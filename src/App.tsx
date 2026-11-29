@@ -65,6 +65,7 @@ import {
   subscribeUsersRealtime,
   syncImportedAgendasToSupabase,
   syncImportedUsersToSupabase,
+  syncPresetAgendas30Nov2026IfNeeded,
   toggleUserStatusInSupabase,
   updateAgendaInSupabase,
   updateUserInSupabase,
@@ -319,7 +320,24 @@ export default function App() {
     }
     try {
       const rows = await fetchAgendasFromSupabase();
-      setAgendas(rows);
+      if (!silent) {
+        try {
+          const synced = await syncPresetAgendas30Nov2026IfNeeded(rows);
+          setAgendas(synced.rows);
+          if (synced.insertedCount > 0) {
+            setSelectedDate('2026-11-30');
+            setSelectedMonth('2026-11');
+            notify(
+              `${synced.insertedCount} agenda Senin, 30 November 2026 berhasil dimasukkan ke Supabase.`,
+              'success'
+            );
+          }
+        } catch {
+          setAgendas(rows);
+        }
+      } else {
+        setAgendas(rows);
+      }
       setSupabaseError('');
     } catch (err) {
       const msg = err instanceof Error ? err.message : 'Gagal memuat data dari Supabase.';
@@ -550,17 +568,24 @@ export default function App() {
         const hasPhone = Boolean(formatWhatsAppNumber(a.noWaAtasan));
         if (!hasPhone) return false;
         if (a.status === 'Dibatalkan' || a.status === 'Draft') return false;
-        return a.tanggal === selectedDate || isAgendaDueSoonWIB(a, reminderNowMs);
+        return (
+          a.tanggal === selectedDate ||
+          a.tanggal >= todayISO ||
+          isAgendaDueSoonWIB(a, reminderNowMs)
+        );
       })
       .sort((a, b) => {
         const aDue = isAgendaDueSoonWIB(a, reminderNowMs) ? 0 : 1;
         const bDue = isAgendaDueSoonWIB(b, reminderNowMs) ? 0 : 1;
         if (aDue !== bDue) return aDue - bDue;
+        const aSelected = a.tanggal === selectedDate ? 0 : 1;
+        const bSelected = b.tanggal === selectedDate ? 0 : 1;
+        if (aSelected !== bSelected) return aSelected - bSelected;
         return a.tanggal === b.tanggal
           ? timeToMinutes(a.jamMulai) - timeToMinutes(b.jamMulai)
           : a.tanggal.localeCompare(b.tanggal);
       });
-  }, [visibleAgendas, selectedDate, reminderNowMs]);
+  }, [visibleAgendas, selectedDate, todayISO, reminderNowMs]);
 
   const dueSoonSupervisorItems = useMemo(
     () => reminderSupervisorItems.filter((a) => isAgendaDueSoonWIB(a, reminderNowMs)),
@@ -568,13 +593,13 @@ export default function App() {
   );
 
   useEffect(() => {
-    if (!currentUser || dueSoonSupervisorItems.length === 0 || alarmAgenda) return;
-    const hasUnshown = dueSoonSupervisorItems.some((a) => !autoRemindedIdsRef.current.has(a.id));
+    if (!currentUser || reminderSupervisorItems.length === 0 || alarmAgenda) return;
+    const hasUnshown = reminderSupervisorItems.some((a) => !autoRemindedIdsRef.current.has(a.id));
     if (hasUnshown) {
-      dueSoonSupervisorItems.forEach((a) => autoRemindedIdsRef.current.add(a.id));
+      reminderSupervisorItems.forEach((a) => autoRemindedIdsRef.current.add(a.id));
       setReminderPopupOpen(true);
     }
-  }, [currentUser, dueSoonSupervisorItems, alarmAgenda]);
+  }, [currentUser, reminderSupervisorItems, alarmAgenda]);
 
   // Automatic 30-second WIB H-1h reminder monitor (sound + modal + sessionStorage 'sudah_bunyi_alarm')
   useEffect(() => {
@@ -587,6 +612,7 @@ export default function App() {
 
       const dueItem = visibleAgendas
         .filter((item) => {
+          if (!formatWhatsAppNumber(item.noWaAtasan)) return false;
           if (item.status !== 'Terjadwal' || item.sudahDiingatkan) return false;
           if (triggeredIds.includes(item.id)) return false;
           const diffMinutes = getMinutesUntilAgendaStartWIB(item, nowMs);
@@ -3927,7 +3953,10 @@ export default function App() {
                     Pengingat Agenda Atasan
                   </h3>
                   <p className="text-[11px] text-emerald-100 truncate">
-                    {formatTanggalLengkap(selectedDate)} &middot; {reminderSupervisorItems.length} agenda memiliki No. HP Atasan
+                    {reminderSupervisorItems.every((item) => item.tanggal === selectedDate)
+                      ? `${formatTanggalLengkap(selectedDate)} · `
+                      : ''}
+                    {reminderSupervisorItems.length} agenda memiliki No. HP Atasan
                   </p>
                 </div>
               </div>

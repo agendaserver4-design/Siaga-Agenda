@@ -272,7 +272,7 @@ export function resolvePosterIllustrationKey(item: AgendaItem): ActivityKey {
     return 'k3_zoom';
   }
   if (
-    /\bai\b|kecerdasan buatan|artifisial|geospasial|medsos|media sosial|konten|pusdatin|infografis|sistem informasi|e-buddy|aplikasi|website|peringatan dini|dashboard|publikasi/.test(
+    /\bai\b|artificial intelligence|aicc|kecerdasan buatan|artifisial|geospasial|medsos|media sosial|konten|pusdatin|infografis|sistem informasi|e-buddy|aplikasi|website|peringatan dini|dashboard|publikasi/.test(
       hay
     )
   ) {
@@ -284,31 +284,34 @@ export function resolvePosterIllustrationKey(item: AgendaItem): ActivityKey {
   if (/senam|olahraga|kebugaran|jalan sehat|car free day|jogging|jumat sehat/.test(hay)) {
     return 'senam';
   }
-  if (/apel|gladi|upacara|gelar pasukan|baris|patroli/.test(hay)) {
+  if (/do'a bersama|doa bersama|korpri|hut |apel|gladi|upacara|gelar pasukan|baris|patroli/.test(hay) && !/rapat koordinasi|rakor|persiapan/.test(hay)) {
     return 'apel';
+  }
+  if (/damkar|kebakaran|pemadam|apar|rescue|sar|evakuasi|api|puting beliung|\bk3\b/.test(hay)) {
+    return 'damkar';
   }
   if (/pesantren|santri|pondok|madrasah|masjid|pramuka|ra muslimat|\bmi |\bmts |\bma /.test(hay)) {
     return 'pesantren';
   }
   if (
-    /sekolah|smp|sma|smk|sdn|\bsd |\btk |siswa|murid|pelajar|kampus|universitas|spab|destana|satlinmas|edukasi|mitigasi|satuan pendidikan/.test(
+    /fgd|focus group|seminar|simposium|lokakarya|workshop|hotel|ballroom|rakornas|provinsi|jatim|bimtek|bimbingan teknis|pelatihan/.test(
+      hay
+    )
+  ) {
+    return 'hotel_fgd';
+  }
+  if (/rapat|rakor|koordinasi|kepegawaian|inventarisasi|bmd|panggilan/.test(hay)) {
+    return /hidrometeorologi|angin|cuaca|banjir|bmkg/.test(hay) ? 'cuaca' : 'rapat';
+  }
+  if (
+    /sekolah|smp|sma|smk|sdn|\bsd |\btk |kb tk|siswa|murid|pelajar|kampus|universitas|spab|destana|edukasi|mitigasi|satuan pendidikan/.test(
       hay
     )
   ) {
     return 'sekolah_edukasi';
   }
-  if (/damkar|kebakaran|pemadam|apar|rescue|sar|evakuasi|api|puting beliung|\bk3\b/.test(hay)) {
-    return 'damkar';
-  }
   if (/angin|cuaca|anemometer|bmkg|iklim|hidrometeorologi|banjir|genangan|hujan|longsor/.test(hay)) {
     return 'cuaca';
-  }
-  if (
-    /fgd|focus group|seminar|simposium|lokakarya|workshop|hotel|ballroom|rakornas|provinsi|jatim|bimtek|pelatihan/.test(
-      hay
-    )
-  ) {
-    return 'hotel_fgd';
   }
   if (
     /kunjungan|survei|survey|monitoring|tinjauan|cek lokasi|posko|logistik|bantuan|penyerahan|antar surat|dinas luar/.test(
@@ -660,32 +663,14 @@ function drawActivityCardBackground(
   } else {
     const bgGrad = ctx.createLinearGradient(cardX, cardY, cardX + cardW, cardY);
     bgGrad.addColorStop(0, theme.washLeft);
-    bgGrad.addColorStop(0.58, theme.washLeft);
+    bgGrad.addColorStop(0.68, theme.washLeft);
     bgGrad.addColorStop(1, theme.washRight);
     ctx.fillStyle = bgGrad;
     ctx.fillRect(cardX, cardY, cardW, cardH);
   }
 
-  // Subtle diffused activity photo atmosphere across middle-right zone (keeps left text ultra-crisp)
-  const photoImg = loadCachedImage(pickActivityPhotoSrc(item), onReady);
-  if (photoImg) {
-    ctx.save();
-    ctx.globalAlpha = isDark ? 0.14 : 0.09;
-    const bgPhotoW = 360;
-    const bgPhotoX = picX - 140;
-    drawImageCover(ctx, photoImg, bgPhotoX, cardY, bgPhotoW, cardH);
-    ctx.restore();
-
-    const maskGrad = ctx.createLinearGradient(bgPhotoX - 10, 0, bgPhotoX + 160, 0);
-    maskGrad.addColorStop(0, cardBgColor);
-    maskGrad.addColorStop(0.45, cardBgColor);
-    maskGrad.addColorStop(1, 'rgba(255,255,255,0)');
-    ctx.fillStyle = isDark ? 'rgba(18, 36, 59, 0.72)' : maskGrad;
-    ctx.fillRect(bgPhotoX - 12, cardY, 175, cardH);
-  }
-
-  // Subtle vector watermark placed cleanly at the middle-right end of the title area
-  const wmX = Math.max(textX + 260, picX - 58);
+  // Subtle vector watermark placed gently near the right text boundary (keeps title/location ultra-crisp like reference poster)
+  const wmX = Math.max(textX + 280, picX - 52);
   const wmY = cardY + cardH * 0.52;
   drawActivityWatermark(
     ctx,
@@ -693,8 +678,8 @@ function drawActivityCardBackground(
     wmX,
     wmY,
     cardH,
-    isDark ? 'rgba(148, 163, 184, 0.14)' : theme.watermarkColor,
-    isDark ? 'rgba(56, 189, 248, 0.12)' : theme.accentColor
+    isDark ? 'rgba(148, 163, 184, 0.10)' : 'rgba(148, 163, 184, 0.08)',
+    isDark ? 'rgba(56, 189, 248, 0.09)' : theme.accentColor
   );
 
   ctx.restore();
@@ -1045,7 +1030,7 @@ export function renderBroadcastPosterCanvas(
       const titleLines = wrapTextLines(ctx, item.judul, textMaxW, 6, false);
 
       ctx.font = `500 ${locPx}px "Poppins", system-ui, sans-serif`;
-      const locLines = wrapTextLines(ctx, `di ${item.lokasi}`, textMaxW, 4, false);
+      const locLines = wrapTextLines(ctx, `di ${item.lokasi}`, textMaxW, 5, false);
 
       const hasBadgeTop = opts.showUpdatedBadge && Boolean(item.isUpdated);
       const hasZoomLine = opts.showZoomUrl && Boolean(item.zoomUrl);
@@ -1455,7 +1440,7 @@ export function renderBroadcastPosterCanvas(
       const isOrangeBadge = idx % 2 === 0;
       const badgeTopColor = isOrangeBadge ? '#F97316' : '#135D9E';
       const badgeBotColor = isOrangeBadge ? '#EA580C' : '#0B467D';
-      const badgeH = Math.min(rowH - 12, item.sampaiSelesai ? 62 : 58);
+      const badgeH = Math.min(rowH - 12, 64);
       const badgeY = cardY + rowH / 2 - badgeH / 2;
 
       ctx.save();
@@ -1465,7 +1450,7 @@ export function renderBroadcastPosterCanvas(
       const pillG = ctx.createLinearGradient(badgeX, badgeY, badgeX, badgeY + badgeH);
       pillG.addColorStop(0, badgeTopColor);
       pillG.addColorStop(1, badgeBotColor);
-      drawRoundedRect(ctx, badgeX, badgeY, badgeW, badgeH, 30);
+      drawRoundedRect(ctx, badgeX, badgeY, badgeW, badgeH, 32);
       ctx.fillStyle = pillG;
       ctx.fill();
       ctx.restore();
@@ -1475,7 +1460,7 @@ export function renderBroadcastPosterCanvas(
       const iconCy = badgeY + badgeH / 2;
       ctx.fillStyle = badgeBotColor;
       ctx.beginPath();
-      ctx.arc(iconCx, iconCy, 21, 0, Math.PI * 2);
+      ctx.arc(iconCx, iconCy, 22, 0, Math.PI * 2);
       ctx.fill();
       ctx.strokeStyle = '#FFFFFF';
       ctx.lineWidth = 2.2;
@@ -1484,22 +1469,13 @@ export function renderBroadcastPosterCanvas(
       drawActivityBadgeIcon(ctx, activityKey, iconCx, iconCy);
 
       ctx.fillStyle = '#FFFFFF';
-      ctx.textAlign = 'left';
-      ctx.font = `800 ${Math.round(26 * Math.max(0.92, fontScale))}px "Poppins", system-ui, sans-serif`;
-      ctx.fillText(
-        item.jamMulai.replace(':', '.'),
-        badgeX + 56,
-        badgeY + (item.sampaiSelesai ? 29 : 31)
-      );
-      ctx.font = item.sampaiSelesai
-        ? '700 12px "Poppins", system-ui, sans-serif'
-        : '700 15px "Poppins", system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      const timeCenterX = badgeX + 108;
+      ctx.font = `800 ${Math.round(25 * Math.max(0.92, fontScale))}px "Poppins", system-ui, sans-serif`;
+      ctx.fillText(item.jamMulai.replace(':', '.'), timeCenterX, badgeY + badgeH * 0.49);
+      ctx.font = '700 15px "Poppins", system-ui, sans-serif';
       ctx.fillStyle = '#FFFFFF';
-      ctx.fillText(
-        item.sampaiSelesai ? 'WIB - Selesai' : 'WIB',
-        badgeX + 56,
-        badgeY + badgeH - 10
-      );
+      ctx.fillText('WIB', timeCenterX, badgeY + badgeH - 11);
       ctx.restore();
 
       // Middle Content Block (Vertically centered inside rowH)
@@ -1563,7 +1539,9 @@ export function renderBroadcastPosterCanvas(
       ctx.stroke();
 
       // Group vs single person icon matching reference poster
-      const isGroupPic = /\bdan\b|,|pegawai|orang|sekretariat|bid\.|trc/i.test(picText);
+      const isGroupPic = /\bdan\b|,|pegawai|orang|sekretariat|perwakilan|beserta|staf|undangan|trc/i.test(
+        picText
+      );
       const iconCenterY = picY + picH / 2;
       ctx.fillStyle = '#EA580C';
       if (isGroupPic) {

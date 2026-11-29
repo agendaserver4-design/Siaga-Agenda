@@ -43,6 +43,7 @@ import {
   formatRentangWaktu,
   formatTanggalLengkap,
   formatTanggalPendek,
+  formatWhatsAppNumber,
   getLocalISODate,
   getPermissions,
   isAgendaDueSoonWIB,
@@ -957,8 +958,9 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             <div className="divide-y divide-slate-100 rounded-xl border border-slate-200 bg-white overflow-hidden">
               {filteredDayAgendas.map((item) => {
                 const catSt = getCategoryStyle(item.kategori);
-                const dueSoon = isAgendaDueSoonWIB(item, nowMs);
-                const waUrl = buildAtasanReminderWhatsAppUrl(item);
+                const hasSupervisorPhone = Boolean(formatWhatsAppNumber(item.noWaAtasan));
+                const dueSoon = hasSupervisorPhone && isAgendaDueSoonWIB(item, nowMs);
+                const waUrl = hasSupervisorPhone ? buildAtasanReminderWhatsAppUrl(item) : '';
                 return (
                   <div
                     key={item.id}
@@ -1013,23 +1015,25 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                     </div>
 
                     <div className="flex items-center gap-2 shrink-0">
-                      <a
-                        href={waUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          onRemindAtasan(item);
-                        }}
-                        className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-bold transition shadow-2xs ${
-                          item.sudahDiingatkan
-                            ? 'bg-emerald-50 border border-emerald-300 text-emerald-800 hover:bg-emerald-100'
-                            : 'bg-[#16A34A] hover:bg-[#15803D] text-white'
-                        }`}
-                      >
-                        <MessageCircle className="w-3.5 h-3.5" />
-                        <span>{item.sudahDiingatkan ? '✓ Sudah Diingatkan' : 'Ingatkan Atasan (WA)'}</span>
-                      </a>
+                      {hasSupervisorPhone && (
+                        <a
+                          href={waUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            onRemindAtasan(item);
+                          }}
+                          className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-bold transition shadow-2xs ${
+                            item.sudahDiingatkan
+                              ? 'bg-emerald-50 border border-emerald-300 text-emerald-800 hover:bg-emerald-100'
+                              : 'bg-[#16A34A] hover:bg-[#15803D] text-white'
+                          }`}
+                        >
+                          <MessageCircle className="w-3.5 h-3.5" />
+                          <span>{item.sudahDiingatkan ? '✓ Sudah Diingatkan' : 'Ingatkan Atasan (WA)'}</span>
+                        </a>
+                      )}
 
                       <div className="flex items-center gap-1 text-emerald-700">
                         <span className="hidden md:inline text-[11px] font-bold">Detail</span>
@@ -1090,7 +1094,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   >
                     Status: {activeDetailAgenda.status}
                   </span>
-                  {isAgendaDueSoonWIB(activeDetailAgenda, nowMs) && (
+                  {Boolean(formatWhatsAppNumber(activeDetailAgenda.noWaAtasan)) &&
+                    isAgendaDueSoonWIB(activeDetailAgenda, nowMs) && (
                     <span className="inline-flex items-center gap-1 rounded-md bg-gradient-to-r from-orange-600 to-red-600 text-white px-2.5 py-0.5 text-[11px] font-extrabold shadow-xs">
                       ⏰ 1 Jam Lagi - Segera Ingatkan Atasan
                     </span>
@@ -1175,24 +1180,26 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 )}
 
                 <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center gap-2">
-                  <a
-                    href={buildAtasanReminderWhatsAppUrl(activeDetailAgenda)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => onRemindAtasan(activeDetailAgenda)}
-                    className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold transition shadow-2xs ${
-                      activeDetailAgenda.sudahDiingatkan
-                        ? 'border border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100'
-                        : 'bg-[#16A34A] hover:bg-[#15803D] text-white'
-                    }`}
-                  >
-                    <MessageCircle className="w-3.5 h-3.5" />
-                    <span>
-                      {activeDetailAgenda.sudahDiingatkan
-                        ? '✓ Sudah Diingatkan'
-                        : 'Ingatkan Atasan (WA)'}
-                    </span>
-                  </a>
+                  {Boolean(formatWhatsAppNumber(activeDetailAgenda.noWaAtasan)) && (
+                    <a
+                      href={buildAtasanReminderWhatsAppUrl(activeDetailAgenda)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => onRemindAtasan(activeDetailAgenda)}
+                      className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold transition shadow-2xs ${
+                        activeDetailAgenda.sudahDiingatkan
+                          ? 'border border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100'
+                          : 'bg-[#16A34A] hover:bg-[#15803D] text-white'
+                      }`}
+                    >
+                      <MessageCircle className="w-3.5 h-3.5" />
+                      <span>
+                        {activeDetailAgenda.sudahDiingatkan
+                          ? '✓ Sudah Diingatkan'
+                          : 'Ingatkan Atasan (WA)'}
+                      </span>
+                    </a>
+                  )}
                   <button
                     type="button"
                     onClick={async () => {
@@ -1484,7 +1491,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5">
                           {activeInSlot.map((item) => {
                             const catSt = getCategoryStyle(item.kategori);
-                            const dueSoon = isAgendaDueSoonWIB(item, nowMs);
+                            const hasSupervisorPhone = Boolean(formatWhatsAppNumber(item.noWaAtasan));
+                            const dueSoon = hasSupervisorPhone && isAgendaDueSoonWIB(item, nowMs);
                             return (
                               <div
                                 key={`${hour}-${item.id}`}
@@ -1519,24 +1527,26 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                                   👤 {item.pejabatPendamping || item.penyelenggara}
                                 </p>
                                 <div className="pt-1.5 flex flex-wrap items-center gap-1.5">
-                                  <a
-                                    href={buildAtasanReminderWhatsAppUrl(item)}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    onClick={() => onRemindAtasan(item)}
-                                    className={`inline-flex items-center gap-1 px-2 py-1 rounded-md text-[10px] font-bold transition ${
-                                      item.sudahDiingatkan
-                                        ? 'bg-emerald-50 border border-emerald-300 text-emerald-800'
-                                        : 'bg-[#16A34A] hover:bg-[#15803D] text-white'
-                                    }`}
-                                  >
-                                    <MessageCircle className="w-3 h-3" />
-                                    <span>
-                                      {item.sudahDiingatkan
-                                        ? '✓ Sudah Diingatkan'
-                                        : 'Ingatkan Atasan (WA)'}
-                                    </span>
-                                  </a>
+                                  {hasSupervisorPhone && (
+                                    <a
+                                      href={buildAtasanReminderWhatsAppUrl(item)}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      onClick={() => onRemindAtasan(item)}
+                                      className={`inline-flex items-center gap-1 px-2 py-1 rounded-md text-[10px] font-bold transition ${
+                                        item.sudahDiingatkan
+                                          ? 'bg-emerald-50 border border-emerald-300 text-emerald-800'
+                                          : 'bg-[#16A34A] hover:bg-[#15803D] text-white'
+                                      }`}
+                                    >
+                                      <MessageCircle className="w-3 h-3" />
+                                      <span>
+                                        {item.sudahDiingatkan
+                                          ? '✓ Sudah Diingatkan'
+                                          : 'Ingatkan Atasan (WA)'}
+                                      </span>
+                                    </a>
+                                  )}
                                   {perms.canEditAgenda && (
                                     <button
                                       type="button"
@@ -1725,7 +1735,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
                     {dayActiveAgendas.map((item) => {
                       const catSt = getCategoryStyle(item.kategori);
-                      const dueSoon = isAgendaDueSoonWIB(item, nowMs);
+                      const hasSupervisorPhone = Boolean(formatWhatsAppNumber(item.noWaAtasan));
+                      const dueSoon = hasSupervisorPhone && isAgendaDueSoonWIB(item, nowMs);
                       return (
                         <div
                           key={item.id}
@@ -1752,22 +1763,24 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                             </p>
                           </div>
                           <div className="flex flex-wrap items-center gap-1.5 pt-1">
-                            <a
-                              href={buildAtasanReminderWhatsAppUrl(item)}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              onClick={() => onRemindAtasan(item)}
-                              className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[10px] font-bold transition ${
-                                item.sudahDiingatkan
-                                  ? 'bg-emerald-50 border border-emerald-300 text-emerald-800'
-                                  : 'bg-[#16A34A] hover:bg-[#15803D] text-white'
-                              }`}
-                            >
-                              <MessageCircle className="w-3 h-3" />
-                              <span>
-                                {item.sudahDiingatkan ? '✓ Sudah Diingatkan' : 'Ingatkan Atasan (WA)'}
-                              </span>
-                            </a>
+                            {hasSupervisorPhone && (
+                              <a
+                                href={buildAtasanReminderWhatsAppUrl(item)}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onClick={() => onRemindAtasan(item)}
+                                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[10px] font-bold transition ${
+                                  item.sudahDiingatkan
+                                    ? 'bg-emerald-50 border border-emerald-300 text-emerald-800'
+                                    : 'bg-[#16A34A] hover:bg-[#15803D] text-white'
+                                }`}
+                              >
+                                <MessageCircle className="w-3 h-3" />
+                                <span>
+                                  {item.sudahDiingatkan ? '✓ Sudah Diingatkan' : 'Ingatkan Atasan (WA)'}
+                                </span>
+                              </a>
+                            )}
                             {perms.canEditAgenda && (
                               <button
                                 type="button"
@@ -2125,7 +2138,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                       <td className="py-3 px-3.5">
                         <div className="font-semibold text-slate-900">{item.judul}</div>
                         <div className="text-xs text-slate-500 mt-0.5">{item.lokasi}</div>
-                        {isAgendaDueSoonWIB(item, nowMs) && (
+                        {Boolean(formatWhatsAppNumber(item.noWaAtasan)) &&
+                          isAgendaDueSoonWIB(item, nowMs) && (
                           <span className="mt-1 inline-flex items-center gap-1 rounded bg-gradient-to-r from-orange-600 to-red-600 text-white px-2 py-0.5 text-[10px] font-extrabold">
                             ⏰ 1 Jam Lagi - Segera Ingatkan Atasan
                           </span>
@@ -2145,22 +2159,24 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                         </span>
                       </td>
                       <td className="py-3 px-3.5 text-right whitespace-nowrap space-x-1">
-                        <a
-                          href={buildAtasanReminderWhatsAppUrl(item)}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          onClick={() => onRemindAtasan(item)}
-                          className={`inline-flex items-center gap-1 px-2.5 py-1 rounded text-xs font-bold transition ${
-                            item.sudahDiingatkan
-                              ? 'bg-emerald-50 border border-emerald-300 text-emerald-800'
-                              : 'bg-[#16A34A] hover:bg-[#15803D] text-white'
-                          }`}
-                        >
-                          <MessageCircle className="w-3 h-3" />
-                          <span>
-                            {item.sudahDiingatkan ? '✓ Sudah Diingatkan' : 'Ingatkan Atasan (WA)'}
-                          </span>
-                        </a>
+                        {Boolean(formatWhatsAppNumber(item.noWaAtasan)) && (
+                          <a
+                            href={buildAtasanReminderWhatsAppUrl(item)}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={() => onRemindAtasan(item)}
+                            className={`inline-flex items-center gap-1 px-2.5 py-1 rounded text-xs font-bold transition ${
+                              item.sudahDiingatkan
+                                ? 'bg-emerald-50 border border-emerald-300 text-emerald-800'
+                                : 'bg-[#16A34A] hover:bg-[#15803D] text-white'
+                            }`}
+                          >
+                            <MessageCircle className="w-3 h-3" />
+                            <span>
+                              {item.sudahDiingatkan ? '✓ Sudah Diingatkan' : 'Ingatkan Atasan (WA)'}
+                            </span>
+                          </a>
+                        )}
                         {perms.canEditAgenda && (
                           <button
                             type="button"
