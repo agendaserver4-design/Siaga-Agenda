@@ -17,6 +17,10 @@ import {
   minutesToTime,
   timeToMinutes,
 } from './types';
+import {
+  PRESET_AGENDAS_01_DES_2026,
+  PRESET_AGENDAS_NOV2026_JAN2027,
+} from './presetAgendas';
 
 const rawSupabaseUrl = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.trim() || '';
 const rawSupabaseAnonKey =
@@ -275,170 +279,146 @@ export async function fetchAgendasFromSupabase(): Promise<AgendaItem[]> {
   return (data || []).map((row) => mapAgendaRowFromDb(row as Record<string, unknown>));
 }
 
-const PRESET_30_NOV_SYNC_FLAG = 'siaga_synced_30nov2026_v1';
+const PRESET_ALL_SYNC_FLAG = 'siaga_synced_all_nov2026_jan2027_v1';
+const PRESET_01_DES_SYNC_FLAG = 'siaga_synced_01des2026_upsert_v1';
 
-const PRESET_AGENDAS_30_NOV_2026: Array<{
-  id: string;
-  judul: string;
-  tanggal: string;
-  waktu: string;
-  tempat: string;
-  bidang_pic: string;
-  status: AgendaStatus;
-}> = [
-  {
-    id: '20261130-0000-4000-8000-000000000001',
-    judul: 'Edukasi Pemadam Kebakaran KB TK Berkah Lestari',
-    tanggal: '2026-11-30',
-    waktu: '08:00 WIB - Selesai',
-    tempat: 'Pos Pemadam Kebakaran Unit Buduran',
-    bidang_pic: 'Bid. Damkarmat',
-    status: 'Terjadwal',
-  },
-  {
-    id: '20261130-0000-4000-8000-000000000002',
-    judul:
-      'Pelaksanaan Inventarisasi BMD Secara Berkala 5 (lima) Tahunan oleh Tim Aset BPKAD Kab. Sidoarjo',
-    tanggal: '2026-11-30',
-    waktu: '08:00 WIB - Selesai',
-    tempat: 'BPBD Kab. Sidoarjo',
-    bidang_pic:
-      'Kasubbag. Umpeg, Sdr. Kusnadi, Sdr. Muhammad Rizal Priyaga dan Sdr. Choirotun Nisa',
-    status: 'Terjadwal',
-  },
-  {
-    id: '20261130-0000-4000-8000-000000000003',
-    judul: 'Pelatihan Artificial Intelligence for Content Creation (AICC) secara luring (offline)',
-    tanggal: '2026-11-30',
-    waktu: '08:00 WIB - Selesai',
-    tempat:
-      'Kantor BLSDM Komdigi Surabaya, Jalan Raya Ketajen No. 36, Kecamatan Gedangan, Kabupaten Sidoarjo',
-    bidang_pic: 'Sdr. Dio Candri Zabarij Umaruzzaman',
-    status: 'Terjadwal',
-  },
-  {
-    id: '20261130-0000-4000-8000-000000000004',
-    judul: "Do'a Bersama untuk Bangsa HUT ke-55 KORPRI Tahun 2026",
-    tanggal: '2026-11-30',
-    waktu: '08:00 WIB - Selesai',
-    tempat: 'Pendopo Belakang Delta Wibawa Kabupaten Sidoarjo',
-    bidang_pic: 'Perwakilan 10 orang terlampir',
-    status: 'Terjadwal',
-  },
-  {
-    id: '20261130-0000-4000-8000-000000000005',
-    judul:
-      'Seminar Nasional Kebencanaan Indonesia: Mitigasi Bencana Dalam Kerangka Keberlanjutan',
-    tanggal: '2026-11-30',
-    waktu: '08:00 WIB - Selesai',
-    tempat: 'Ruang Dharmawangsa 5, Lantai 2 Sekolah Pascasarjana, Universitas Airlangga',
-    bidang_pic: 'Sdr. Kusnadi dan Sdr. Dhito Tri Wahyudi',
-    status: 'Terjadwal',
-  },
-  {
-    id: '20261130-0000-4000-8000-000000000006',
-    judul: 'Panggilan Kepegawaian',
-    tanggal: '2026-11-30',
-    waktu: '08:00 WIB - Selesai',
-    tempat: 'Ruang Rapat BPBD Kab. Sidoarjo',
-    bidang_pic: 'Kabid. Damkarmat, Sdr. Endang Paryati, Sdr. Danton Krian dan undangan terlampir',
-    status: 'Terjadwal',
-  },
-  {
-    id: '20261130-0000-4000-8000-000000000007',
-    judul: 'Rakor Antisipasi Bencana Hidrometeorologi Tahun 2026',
-    tanggal: '2026-11-30',
-    waktu: '08:00 WIB - Selesai',
-    tempat: 'Opsroom Sekretariat Daerah Kab. Sidoarjo',
-    bidang_pic: 'Kalaksa, Kabid. PK, staf PK dan undangan terlampir',
-    status: 'Terjadwal',
-  },
-  {
-    id: '20261130-0000-4000-8000-000000000008',
-    judul:
-      'Bimbingan Teknis Peningkatan kesiapsiagaan masyarakat terhadap risiko bencana hidrometeorologi',
-    tanggal: '2026-11-30',
-    waktu: '09:00 WIB - Selesai',
-    tempat: 'Lantai 2 Pendopo Balai Desa Janti',
-    bidang_pic: 'Bid. PK',
-    status: 'Terjadwal',
-  },
-  {
-    id: '20261130-0000-4000-8000-000000000009',
-    judul: 'Rapat Koordinasi tentang Rencana Pemberian Bansos Kebakaran Rumah Penduduk',
-    tanggal: '2026-11-30',
-    waktu: '10:00 WIB - Selesai',
-    tempat:
-      'Ruang Rapat BPBD Kabupaten Sidoarjo (Ds. Wonoplintahan Kec. Prambon, Ds. Sawocangkring, Kec. Wonoayu, Ds. Wedoro Kec. Waru, dan Kelurahan Ngelom, Kec. Taman)',
-    bidang_pic: 'Kabid. Damkarmat beserta staf dan undangan terlampir',
-    status: 'Terjadwal',
-  },
-  {
-    id: '20261130-0000-4000-8000-00000000000a',
-    judul: 'Rapat Koordinasi Panitia Persiapan Pelaksanaan Apel Akbar Satlinmas',
-    tanggal: '2026-11-30',
-    waktu: '13:00 WIB - Selesai',
-    tempat:
-      'Ruang Rapat Binaloka Adhikara, Kantor Gubernur Provinsi Jawa Timur, Jl. Pahlawan No. 110, Surabaya',
-    bidang_pic: 'Kabid. Damkarmat',
-    status: 'Terjadwal',
-  },
-];
-
-export async function syncPresetAgendas30Nov2026IfNeeded(
-  existingRows: AgendaItem[]
-): Promise<{ rows: AgendaItem[]; insertedCount: number }> {
+export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Promise<{
+  rows: AgendaItem[];
+  insertedCount: number;
+  updatedCount: number;
+  focusDate?: string;
+}> {
   const client = assertClient();
-  const presetIds = new Set(PRESET_AGENDAS_30_NOV_2026.map((p) => p.id));
-  const presetTitles = new Set(
-    PRESET_AGENDAS_30_NOV_2026.map((p) => p.judul.trim().toLowerCase())
-  );
+  let workingRows = existingRows;
+  let insertedCount = 0;
+  let updatedCount = 0;
+  let focusDate: string | undefined;
 
-  const alreadyPresentOnServer = existingRows.some(
-    (row) =>
-      presetIds.has(row.id) ||
-      (row.tanggal === '2026-11-30' && presetTitles.has(row.judul.trim().toLowerCase()))
-  );
+  const isAllSynced =
+    typeof window !== 'undefined' && window.localStorage.getItem(PRESET_ALL_SYNC_FLAG) === '1';
 
-  if (alreadyPresentOnServer) {
+  if (!isAllSynced) {
+    const existingIds = new Set(workingRows.map((row) => row.id));
+    const existingDateTitleKeys = new Set(
+      workingRows.map((row) => `${row.tanggal}|${row.judul.trim().toLowerCase()}`)
+    );
+
+    const missingRows = PRESET_AGENDAS_NOV2026_JAN2027.filter(
+      (preset) =>
+        !existingIds.has(preset.id) &&
+        !existingDateTitleKeys.has(`${preset.tanggal}|${preset.judul.trim().toLowerCase()}`)
+    );
+
+    if (missingRows.length > 0) {
+      const chunkSize = 100;
+      for (let i = 0; i < missingRows.length; i += chunkSize) {
+        const chunk = missingRows.slice(i, i + chunkSize);
+        const { error } = await client
+          .from('agenda')
+          .upsert(chunk, { onConflict: 'id', ignoreDuplicates: true });
+
+        if (error && error.code === '22P02') {
+          const withoutIds = chunk.map(({ id: _id, ...rest }) => rest);
+          const retry = await client.from('agenda').insert(withoutIds);
+          if (retry.error) {
+            throw new Error(formatSupabaseError(retry.error));
+          }
+        } else if (error) {
+          throw new Error(formatSupabaseError(error));
+        }
+      }
+      insertedCount += missingRows.length;
+      focusDate = '2026-11-30';
+      workingRows = await fetchAgendasFromSupabase();
+    }
+
     if (typeof window !== 'undefined') {
       try {
-        window.localStorage.setItem(PRESET_30_NOV_SYNC_FLAG, '1');
+        window.localStorage.setItem(PRESET_ALL_SYNC_FLAG, '1');
       } catch {
         // ignore
       }
     }
-    return { rows: existingRows, insertedCount: 0 };
   }
 
-  if (typeof window !== 'undefined' && window.localStorage.getItem(PRESET_30_NOV_SYNC_FLAG) === '1') {
-    return { rows: existingRows, insertedCount: 0 };
-  }
+  const isDec01Synced =
+    typeof window !== 'undefined' && window.localStorage.getItem(PRESET_01_DES_SYNC_FLAG) === '1';
 
-  const { error } = await client
-    .from('agenda')
-    .upsert(PRESET_AGENDAS_30_NOV_2026, { onConflict: 'id', ignoreDuplicates: true });
+  if (!isDec01Synced) {
+    const dec01ToInsert: typeof PRESET_AGENDAS_01_DES_2026 = [];
+    let dec01Changed = false;
 
-  if (error && error.code === '22P02') {
-    const withoutIds = PRESET_AGENDAS_30_NOV_2026.map(({ id: _id, ...rest }) => rest);
-    const retry = await client.from('agenda').insert(withoutIds);
-    if (retry.error) {
-      throw new Error(formatSupabaseError(retry.error));
+    for (const item of PRESET_AGENDAS_01_DES_2026) {
+      const normalizedTitle = item.judul.trim().toLowerCase();
+      const match = workingRows.find(
+        (row) =>
+          row.id === item.id ||
+          (row.tanggal === item.tanggal && row.judul.trim().toLowerCase() === normalizedTitle)
+      );
+
+      if (match) {
+        const needsOverwrite =
+          match.judul !== item.judul ||
+          formatRentangWaktu(match) !== item.waktu ||
+          match.lokasi !== item.tempat ||
+          match.pejabatPendamping !== item.bidang_pic ||
+          match.status !== item.status;
+
+        if (needsOverwrite) {
+          const { error: updErr } = await client
+            .from('agenda')
+            .update({
+              judul: item.judul,
+              tanggal: item.tanggal,
+              waktu: item.waktu,
+              tempat: item.tempat,
+              bidang_pic: item.bidang_pic,
+              status: item.status,
+            })
+            .eq('id', match.id);
+          if (updErr) {
+            throw new Error(formatSupabaseError(updErr));
+          }
+          updatedCount += 1;
+          dec01Changed = true;
+        }
+      } else {
+        dec01ToInsert.push(item);
+      }
     }
-  } else if (error) {
-    throw new Error(formatSupabaseError(error));
-  }
 
-  if (typeof window !== 'undefined') {
-    try {
-      window.localStorage.setItem(PRESET_30_NOV_SYNC_FLAG, '1');
-    } catch {
-      // ignore
+    if (dec01ToInsert.length > 0) {
+      const { error } = await client
+        .from('agenda')
+        .upsert(dec01ToInsert, { onConflict: 'id', ignoreDuplicates: true });
+      if (error && error.code === '22P02') {
+        const withoutIds = dec01ToInsert.map(({ id: _id, ...rest }) => rest);
+        const retry = await client.from('agenda').insert(withoutIds);
+        if (retry.error) {
+          throw new Error(formatSupabaseError(retry.error));
+        }
+      } else if (error) {
+        throw new Error(formatSupabaseError(error));
+      }
+      insertedCount += dec01ToInsert.length;
+      dec01Changed = true;
+    }
+
+    if (typeof window !== 'undefined') {
+      try {
+        window.localStorage.setItem(PRESET_01_DES_SYNC_FLAG, '1');
+      } catch {
+        // ignore
+      }
+    }
+
+    if (dec01Changed) {
+      focusDate = '2026-12-01';
+      workingRows = await fetchAgendasFromSupabase();
     }
   }
 
-  const refreshed = await fetchAgendasFromSupabase();
-  return { rows: refreshed, insertedCount: PRESET_AGENDAS_30_NOV_2026.length };
+  return { rows: workingRows, insertedCount, updatedCount, focusDate };
 }
 
 export async function fetchConflictsFromSupabase(candidate: {

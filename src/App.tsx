@@ -65,7 +65,7 @@ import {
   subscribeUsersRealtime,
   syncImportedAgendasToSupabase,
   syncImportedUsersToSupabase,
-  syncPresetAgendas30Nov2026IfNeeded,
+  syncPresetAgendasIfNeeded,
   toggleUserStatusInSupabase,
   updateAgendaInSupabase,
   updateUserInSupabase,
@@ -322,15 +322,16 @@ export default function App() {
       const rows = await fetchAgendasFromSupabase();
       if (!silent) {
         try {
-          const synced = await syncPresetAgendas30Nov2026IfNeeded(rows);
+          const synced = await syncPresetAgendasIfNeeded(rows);
           setAgendas(synced.rows);
-          if (synced.insertedCount > 0) {
-            setSelectedDate('2026-11-30');
-            setSelectedMonth('2026-11');
-            notify(
-              `${synced.insertedCount} agenda Senin, 30 November 2026 berhasil dimasukkan ke Supabase.`,
-              'success'
-            );
+          if (synced.insertedCount > 0 || synced.updatedCount > 0) {
+            const targetDate = synced.focusDate || '2026-12-01';
+            setSelectedDate(targetDate);
+            setSelectedMonth(targetDate.slice(0, 7));
+            const parts: string[] = [];
+            if (synced.insertedCount > 0) parts.push(`${synced.insertedCount} agenda baru ditambahkan`);
+            if (synced.updatedCount > 0) parts.push(`${synced.updatedCount} agenda yang sama diperbarui/ditimpa`);
+            notify(`${parts.join(' dan ')} di Supabase.`, 'success');
           }
         } catch {
           setAgendas(rows);
