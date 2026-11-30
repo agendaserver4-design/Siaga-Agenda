@@ -166,10 +166,10 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
   },
   {
     "id": "20261201-0000-4000-8000-000000000001",
-    "judul": "Pelatihan K3 Kebakaran Kelas DC",
+    "judul": "Pelatihan K3 Kebakaran Kelas DC secara daring",
     "tanggal": "2026-12-01",
     "waktu": "08:00 WIB - Selesai",
-    "tempat": "Zoom Meeting (Daring)",
+    "tempat": "Zoom Meeting",
     "bidang_pic": "Sdr. Shofyan Pandu Maulana",
     "status": "Terjadwal"
   },
@@ -215,7 +215,7 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "tanggal": "2026-12-01",
     "waktu": "08:30 WIB - Selesai",
     "tempat": "Aula Lt. 3 Dinas Sosial Kab. Sidoarjo",
-    "bidang_pic": "Sr. Kiya Sudarmawan",
+    "bidang_pic": "Sdr. Kiya Sudarmawan",
     "status": "Terjadwal"
   },
   {
@@ -241,7 +241,7 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "judul": "Rapat Koordinasi Kesiapsiagaan Darurat dan Logistik Provinsi Jawa Timur Tahun 2026",
     "tanggal": "2026-12-01",
     "waktu": "09:00 WIB - Selesai",
-    "tempat": "Ruang Rapat Binaloka Adhikara, Kantor Gubernur Jawa Timur Jl. Pahlawan No. 110, Alun-Alun Contong Kecamatan Bubutan, Surabaya",
+    "tempat": "Ruang Rapat Binaloka Adhikara, Kantor Gubernur Jawa Timur Jl. Pahlawan No.110, Alun-Alun Contong Kecamatan Bubutan, Surabaya",
     "bidang_pic": "Kalaksa",
     "status": "Terjadwal"
   },

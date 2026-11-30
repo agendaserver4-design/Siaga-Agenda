@@ -280,7 +280,7 @@ export async function fetchAgendasFromSupabase(): Promise<AgendaItem[]> {
 }
 
 const PRESET_ALL_SYNC_FLAG = 'siaga_synced_all_nov2026_jan2027_v1';
-const PRESET_01_DES_SYNC_FLAG = 'siaga_synced_01des2026_upsert_v1';
+const PRESET_01_DES_SYNC_FLAG = 'siaga_synced_01des2026_upsert_v2';
 
 export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Promise<{
   rows: AgendaItem[];
@@ -348,12 +348,21 @@ export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Pro
     const dec01ToInsert: typeof PRESET_AGENDAS_01_DES_2026 = [];
     let dec01Changed = false;
 
+    const normalizeForMatch = (title: string) =>
+      title
+        .trim()
+        .toLowerCase()
+        .replace(/\s+secara\s+daring$/i, '')
+        .replace(/[.]+$/, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+
     for (const item of PRESET_AGENDAS_01_DES_2026) {
-      const normalizedTitle = item.judul.trim().toLowerCase();
+      const normalizedTitle = normalizeForMatch(item.judul);
       const match = workingRows.find(
         (row) =>
           row.id === item.id ||
-          (row.tanggal === item.tanggal && row.judul.trim().toLowerCase() === normalizedTitle)
+          (row.tanggal === item.tanggal && normalizeForMatch(row.judul) === normalizedTitle)
       );
 
       if (match) {
