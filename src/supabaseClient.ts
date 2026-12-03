@@ -19,7 +19,9 @@ import {
 } from './types';
 import {
   PRESET_AGENDAS_01_DES_2026,
+  PRESET_AGENDAS_03_DES_2026,
   PRESET_AGENDAS_NOV2026_JAN2027,
+  PresetAgendaSeedRow,
 } from './presetAgendas';
 
 const rawSupabaseUrl = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.trim() || '';
@@ -281,6 +283,7 @@ export async function fetchAgendasFromSupabase(): Promise<AgendaItem[]> {
 
 const PRESET_ALL_SYNC_FLAG = 'siaga_synced_all_nov2026_jan2027_v1';
 const PRESET_01_DES_SYNC_FLAG = 'siaga_synced_01des2026_upsert_v2';
+const PRESET_03_DES_SYNC_FLAG = 'siaga_synced_03des2026_upsert_v1';
 
 export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Promise<{
   rows: AgendaItem[];
@@ -341,12 +344,17 @@ export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Pro
     }
   }
 
-  const isDec01Synced =
-    typeof window !== 'undefined' && window.localStorage.getItem(PRESET_01_DES_SYNC_FLAG) === '1';
+  const syncBatchWithOverwrite = async (
+    items: PresetAgendaSeedRow[],
+    flagKey: string,
+    targetDate: string
+  ) => {
+    const isSynced =
+      typeof window !== 'undefined' && window.localStorage.getItem(flagKey) === '1';
+    if (isSynced) return;
 
-  if (!isDec01Synced) {
-    const dec01ToInsert: typeof PRESET_AGENDAS_01_DES_2026 = [];
-    let dec01Changed = false;
+    const toInsert: PresetAgendaSeedRow[] = [];
+    let batchChanged = false;
 
     const normalizeForMatch = (title: string) =>
       title
@@ -357,7 +365,7 @@ export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Pro
         .replace(/\s+/g, ' ')
         .trim();
 
-    for (const item of PRESET_AGENDAS_01_DES_2026) {
+    for (const item of items) {
       const normalizedTitle = normalizeForMatch(item.judul);
       const match = workingRows.find(
         (row) =>
@@ -389,19 +397,19 @@ export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Pro
             throw new Error(formatSupabaseError(updErr));
           }
           updatedCount += 1;
-          dec01Changed = true;
+          batchChanged = true;
         }
       } else {
-        dec01ToInsert.push(item);
+        toInsert.push(item);
       }
     }
 
-    if (dec01ToInsert.length > 0) {
+    if (toInsert.length > 0) {
       const { error } = await client
         .from('agenda')
-        .upsert(dec01ToInsert, { onConflict: 'id', ignoreDuplicates: true });
+        .upsert(toInsert, { onConflict: 'id', ignoreDuplicates: true });
       if (error && error.code === '22P02') {
-        const withoutIds = dec01ToInsert.map(({ id: _id, ...rest }) => rest);
+        const withoutIds = toInsert.map(({ id: _id, ...rest }) => rest);
         const retry = await client.from('agenda').insert(withoutIds);
         if (retry.error) {
           throw new Error(formatSupabaseError(retry.error));
@@ -409,23 +417,26 @@ export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Pro
       } else if (error) {
         throw new Error(formatSupabaseError(error));
       }
-      insertedCount += dec01ToInsert.length;
-      dec01Changed = true;
+      insertedCount += toInsert.length;
+      batchChanged = true;
     }
 
     if (typeof window !== 'undefined') {
       try {
-        window.localStorage.setItem(PRESET_01_DES_SYNC_FLAG, '1');
+        window.localStorage.setItem(flagKey, '1');
       } catch {
         // ignore
       }
     }
 
-    if (dec01Changed) {
-      focusDate = '2026-12-01';
+    if (batchChanged) {
+      focusDate = targetDate;
       workingRows = await fetchAgendasFromSupabase();
     }
-  }
+  };
+
+  await syncBatchWithOverwrite(PRESET_AGENDAS_01_DES_2026, PRESET_01_DES_SYNC_FLAG, '2026-12-01');
+  await syncBatchWithOverwrite(PRESET_AGENDAS_03_DES_2026, PRESET_03_DES_SYNC_FLAG, '2026-12-03');
 
   return { rows: workingRows, insertedCount, updatedCount, focusDate };
 }

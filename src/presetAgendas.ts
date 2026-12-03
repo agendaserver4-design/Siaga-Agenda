@@ -97,7 +97,7 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "judul": "Koordinasi BPBD se-Jawa Timur Menghadapi Bencana Hidrometeorologi dan Penguatan Kapasitas Kaji Cepat Berbasis GEDSI dan API 2026/2027",
     "tanggal": "2026-12-03",
     "waktu": "06:00 WIB - Selesai",
-    "tempat": "Menunggu konfirmasi",
+    "tempat": "Hotel Harris and Convention Malang, Ahmad Yani Utara, Jl. Riverside Blk. C No.1, Polowijen, Blimbing, Kota Malang",
     "bidang_pic": "Kabid. KLRR dan Sdr. Alfiansyah Arya",
     "status": "Terjadwal"
   },
@@ -115,7 +115,7 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "judul": "Serah Terima SK Pensiun PNS dan Pengarahan Taspen",
     "tanggal": "2026-12-03",
     "waktu": "08:00 WIB - Selesai",
-    "tempat": "Hotel Luminor Sidoarjo, Ballroom Lantai L Jl. Pahlawan, Jetis, Kec. Sidoarjo, Kabupaten Sidoarjo",
+    "tempat": "Hotel Luminor Sidoarjo, Ballroom Lantai L, Jl. Pahlawan, Jetis, Kec. Sidoarjo, Kabupaten Sidoarjo",
     "bidang_pic": "Sdr. Endang Paryati",
     "status": "Terjadwal"
   },
@@ -135,6 +135,33 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "waktu": "08:00 WIB - Selesai",
     "tempat": "Pos Damkarmat",
     "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261203-0000-4000-8000-000000000006",
+    "judul": "Koordinasi dengan Dinas Lingkungan Hidup, Kebersihan dan Pertamanan Kota Pasuruan",
+    "tanggal": "2026-12-03",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Kantor Dinas Lingkungan Hidup Kota Pasuruan",
+    "bidang_pic": "Kasubbag. Umpeg dan Sdr. Teguh Prasetyo",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261203-0000-4000-8000-000000000007",
+    "judul": "Koordinasi dan konsultasi tentang mitigasi bencana alam dari DPRD Kabupaten Bondowoso",
+    "tanggal": "2026-12-03",
+    "waktu": "12:00 WIB - Selesai",
+    "tempat": "Badan Penanggulangan Bencana Daerah Kabupaten Sidoarjo",
+    "bidang_pic": "Kalaksa, Plt. Sekretaris, Kabid PK dan staf",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261203-0000-4000-8000-000000000008",
+    "judul": "Pelatihan Simulasi Penanganan Bencana dan Kebakaran",
+    "tanggal": "2026-12-03",
+    "waktu": "13:00 WIB - Selesai",
+    "tempat": "Puskesmas Waru, Jl. Barito No. 1 Wisma Tropodo, Waru, Sidoarjo",
+    "bidang_pic": "Bid. PK dan Bid. Damkarmat",
     "status": "Terjadwal"
   },
   {
@@ -2098,4 +2125,8 @@ export const PRESET_AGENDAS_01_DES_2026: PresetAgendaSeedRow[] =
       item.tanggal === '2026-12-01' &&
       item.id !== '20261201-0000-4000-8000-000000000006'
   );
+
+export const PRESET_AGENDAS_03_DES_2026: PresetAgendaSeedRow[] =
+  PRESET_AGENDAS_NOV2026_JAN2027.filter((item) => item.tanggal === '2026-12-03');
+
 
