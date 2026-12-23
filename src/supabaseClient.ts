@@ -20,7 +20,9 @@ import {
 import {
   PRESET_AGENDAS_01_DES_2026,
   PRESET_AGENDAS_03_DES_2026,
+  PRESET_AGENDAS_DES_POSTER_2026,
   PRESET_AGENDAS_NOV2026_JAN2027,
+  PRESET_AGENDAS_OKT_2026,
   PresetAgendaSeedRow,
 } from './presetAgendas';
 
@@ -284,6 +286,8 @@ export async function fetchAgendasFromSupabase(): Promise<AgendaItem[]> {
 const PRESET_ALL_SYNC_FLAG = 'siaga_synced_all_nov2026_jan2027_v1';
 const PRESET_01_DES_SYNC_FLAG = 'siaga_synced_01des2026_upsert_v2';
 const PRESET_03_DES_SYNC_FLAG = 'siaga_synced_03des2026_upsert_v1';
+const PRESET_OKT_SYNC_FLAG = 'siaga_synced_okt2026_upsert_v1';
+const PRESET_DES_POSTER_SYNC_FLAG = 'siaga_synced_des_poster_2026_upsert_v1';
 
 export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Promise<{
   rows: AgendaItem[];
@@ -354,6 +358,7 @@ export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Pro
     if (isSynced) return;
 
     const toInsert: PresetAgendaSeedRow[] = [];
+    const matchedRowIds = new Set<string>();
     let batchChanged = false;
 
     const normalizeForMatch = (title: string) =>
@@ -367,13 +372,17 @@ export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Pro
 
     for (const item of items) {
       const normalizedTitle = normalizeForMatch(item.judul);
-      const match = workingRows.find(
-        (row) =>
-          row.id === item.id ||
-          (row.tanggal === item.tanggal && normalizeForMatch(row.judul) === normalizedTitle)
-      );
+      const itemStart = parseWaktuRange(item.waktu).jamMulai;
+      const match = workingRows.find((row) => {
+        if (matchedRowIds.has(row.id)) return false;
+        if (row.id === item.id) return true;
+        if (row.tanggal !== item.tanggal) return false;
+        if (normalizeForMatch(row.judul) !== normalizedTitle) return false;
+        return row.jamMulai === itemStart;
+      });
 
       if (match) {
+        matchedRowIds.add(match.id);
         const needsOverwrite =
           match.judul !== item.judul ||
           formatRentangWaktu(match) !== item.waktu ||
@@ -405,17 +414,21 @@ export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Pro
     }
 
     if (toInsert.length > 0) {
-      const { error } = await client
-        .from('agenda')
-        .upsert(toInsert, { onConflict: 'id', ignoreDuplicates: true });
-      if (error && error.code === '22P02') {
-        const withoutIds = toInsert.map(({ id: _id, ...rest }) => rest);
-        const retry = await client.from('agenda').insert(withoutIds);
-        if (retry.error) {
-          throw new Error(formatSupabaseError(retry.error));
+      const chunkSize = 100;
+      for (let i = 0; i < toInsert.length; i += chunkSize) {
+        const chunk = toInsert.slice(i, i + chunkSize);
+        const { error } = await client
+          .from('agenda')
+          .upsert(chunk, { onConflict: 'id', ignoreDuplicates: true });
+        if (error && error.code === '22P02') {
+          const withoutIds = chunk.map(({ id: _id, ...rest }) => rest);
+          const retry = await client.from('agenda').insert(withoutIds);
+          if (retry.error) {
+            throw new Error(formatSupabaseError(retry.error));
+          }
+        } else if (error) {
+          throw new Error(formatSupabaseError(error));
         }
-      } else if (error) {
-        throw new Error(formatSupabaseError(error));
       }
       insertedCount += toInsert.length;
       batchChanged = true;
@@ -437,6 +450,12 @@ export async function syncPresetAgendasIfNeeded(existingRows: AgendaItem[]): Pro
 
   await syncBatchWithOverwrite(PRESET_AGENDAS_01_DES_2026, PRESET_01_DES_SYNC_FLAG, '2026-12-01');
   await syncBatchWithOverwrite(PRESET_AGENDAS_03_DES_2026, PRESET_03_DES_SYNC_FLAG, '2026-12-03');
+  await syncBatchWithOverwrite(PRESET_AGENDAS_OKT_2026, PRESET_OKT_SYNC_FLAG, '2026-10-31');
+  await syncBatchWithOverwrite(
+    PRESET_AGENDAS_DES_POSTER_2026,
+    PRESET_DES_POSTER_SYNC_FLAG,
+    '2026-12-23'
+  );
 
   return { rows: workingRows, insertedCount, updatedCount, focusDate };
 }

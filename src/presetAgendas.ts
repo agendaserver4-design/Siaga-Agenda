@@ -39,6 +39,258 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "status": "Terjadwal"
   },
   {
+    "id": "20261223-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-23",
+    "waktu": "07:00 WIB - Selesai",
+    "judul": "Pelatihan terkait Pengetahuan resiko bencana kebakaran dan kesiapsiagaan penanganan awal kebakaran",
+    "tempat": "PT. Pakarti Riken Indonesia, Gedangan - Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261223-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-23",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Survey Lokasi dan Rapat Teknis Pengamanan Kegiatan",
+    "tempat": "R. Rapat Stadion Gelora Delta Sidoarjo, Jl. Pahlawan Wismasarinadi, Magersari, Kab. Sidoarjo",
+    "bidang_pic": "Plt. Sekretaris dan Bid. Damkar",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261223-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-23",
+    "waktu": "09:00 WIB - Selesai",
+    "judul": "Sidak Banjir Bersama Wakil Bupati Sidoarjo",
+    "tempat": "Desa Durungbedug, Kec. Candi",
+    "bidang_pic": "Kabid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261223-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-23",
+    "waktu": "09:00 WIB - Selesai",
+    "judul": "Inspeksi Rekomendasi Keselamatan Kebakaran",
+    "tempat": "1. PT. Mulia Gunung Mas (MGM Bosco Logistic), Jl. Tambak Sawah 5 A Waru - Sidoarjo; 2. PT. Indraco (Suncity Mall), Jl. Pahlawan No. 1 Sidoarjo; 3. PT. Prima Dinamika Sentosa, Jl. Raya Sumorame No. 53 Candi - Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261223-0000-4000-8000-000000000005",
+    "tanggal": "2026-12-23",
+    "waktu": "10:00 WIB - Selesai",
+    "judul": "Sidak Banjir Bersama Wakil Bupati Sidoarjo",
+    "tempat": "Desa Bringinbendo, Kec. Taman",
+    "bidang_pic": "Kabid. KLRR",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261223-0000-4000-8000-000000000006",
+    "tanggal": "2026-12-23",
+    "waktu": "13:00 WIB - Selesai",
+    "judul": "Desk Pemenuhan Tindak Lanjut Hasil Pemeriksaan Inspektorat",
+    "tempat": "Ruang Rapat Nara Pradipa pada Inspektorat Daerah",
+    "bidang_pic": "Bidang PK dan Bidang KLRR",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261223-0000-4000-8000-000000000007",
+    "tanggal": "2026-12-23",
+    "waktu": "13:00 WIB - Selesai",
+    "judul": "Rapat Paripurna DPRD",
+    "tempat": "Ruang Sidang Paripurna DPRD Kab. Sidoarjo",
+    "bidang_pic": "Plt. Sekretaris",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261222-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-22",
+    "waktu": "07:00 WIB - Selesai",
+    "judul": "Apel Gelar Pasukan Operasi Lilin Semeru 2026",
+    "tempat": "Lapangan Apel Polresta Sidoarjo",
+    "bidang_pic": "Perwakilan 8 orang Bidang Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261222-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-22",
+    "waktu": "07:30 WIB - Selesai",
+    "judul": "Apel Gelar Pasukan Operasi Lilin Semeru 2026",
+    "tempat": "Lapangan Apel Polresta Sidoarjo",
+    "bidang_pic": "Kabid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261222-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-22",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Kunjungan edukasi bencana PAUD Teratai Desa Entalsewu",
+    "tempat": "Pos Pemadam Kebakaran Unit Kota",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261222-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-22",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Kegiatan Rutin Bulanan DWP BPBD Kab. Sidoarjo",
+    "tempat": "Gedung Youth Center Dinas Kepemudaan, Olahraga dan Pariwisata Kab. Sidoarjo",
+    "bidang_pic": "Seluruh DWP BPBD Kab. Sidoarjo",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261221-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-21",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Rapat Koordinasi Penanganan Kondisi Siaga Darurat",
+    "tempat": "Ruang Rapat BPBD Kab. Sidoarjo",
+    "bidang_pic": "Kalaksa, Bidang KLRR dan TRC",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261221-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-21",
+    "waktu": "10:00 WIB - Selesai",
+    "judul": "Kunjungan Kerja Dinas Pemadam Kebakaran dan Penyelamatan Kab. Banjar",
+    "tempat": "Ruang Rapat BPBD Kab. Sidoarjo",
+    "bidang_pic": "Kabid. Damkarmat dan staf",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261218-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-18",
+    "waktu": "07:30 WIB - Selesai",
+    "judul": "Kerja Bhakti Bersama",
+    "tempat": "Lingkungan BPBD Kab. Sidoarjo",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261218-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-18",
+    "waktu": "08:30 WIB - Selesai",
+    "judul": "Desk Pemutakhiran Daftar Data Tahun 2026 dan Perencanaan Data Tahun 2027",
+    "tempat": "Ruang Rapat Pembangunan I dan II Bappeda",
+    "bidang_pic": "Sdr. Nirma Rohmani dan Sdr. Choirotun Nisa'",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261218-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-18",
+    "waktu": "09:00 WIB - Selesai",
+    "judul": "Rapat Koordinasi Lintas Sektoral Operasi Lilin Semeru 2026 Kesiapan Pengamanan Nataru",
+    "tempat": "Ruang Rapat Gedung Satlantas Lantai 2 Polresta Sidoarjo",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261218-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-18",
+    "waktu": "10:00 WIB - Selesai",
+    "judul": "Koordinasi Keperluan Administrasi Tahun 2027 untuk Pegawai Non ASN",
+    "tempat": "Ruang Rapat BPBD Kab. Sidoarjo",
+    "bidang_pic": "Kasubbag Umpeg dan non ASN terlampir",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261218-0000-4000-8000-000000000005",
+    "tanggal": "2026-12-18",
+    "waktu": "10:00 WIB - Selesai",
+    "judul": "Diskusi pembahasan update data draf renkon Lusi dengan Tim Direktorat Kesiapsiagaan BNPB",
+    "tempat": "Zoom Meeting (Daring)",
+    "bidang_pic": "Kabid PK dan Sdr. Agus Sugiharto",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261218-0000-4000-8000-000000000006",
+    "tanggal": "2026-12-18",
+    "waktu": "19:00 WIB - Selesai",
+    "judul": "Sosialisasi Mitigasi Bencana Alam dan Iklim",
+    "tempat": "Desa Karangtanjung",
+    "bidang_pic": "Sdr. Hamdan Maulana A dan Sdr. Aries Darmaji",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261217-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-17",
+    "waktu": "07:00 WIB - Selesai",
+    "judul": "Monev gabungan akses menuju wisata religi Makam Dewi Ayu Sekardadu bersama Ibu Wakil Bupati Sidoarjo",
+    "tempat": "Dermaga Depo Pasar Ikan Sidoarjo, Jl. Lingkar Timur Sidoarjo",
+    "bidang_pic": "Kabid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261217-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-17",
+    "waktu": "07:00 WIB - Selesai",
+    "judul": "Edukasi dan simulasi penanganan kedaruratan",
+    "tempat": "SMP Negeri 1 Sidoarjo",
+    "bidang_pic": "Bid. PK dan Bid. KLRR",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261217-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-17",
+    "waktu": "07:30 WIB - Selesai",
+    "judul": "Rapat Intern Evaluasi Tahun 2026 dan Persiapan Tahun 2027",
+    "tempat": "Ruang Rapat BPBD Kabupaten Sidoarjo",
+    "bidang_pic": "Kalaksa beserta Seluruh Pejabat Struktural",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261217-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-17",
+    "waktu": "07:30 WIB - Selesai",
+    "judul": "Tindak Lanjut Pemotongan Kabel tidak berijin di Ruas Blurukidul (Lingkar Timur) - Sidoklumpuk",
+    "tempat": "Tusuk Jari Desa Bluru Kidul",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261217-0000-4000-8000-000000000005",
+    "tanggal": "2026-12-17",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Sosialisasi Sasaran Program Gerakan ASN Peduli Pekerja Rentan di Lingkungan Pemkab. Sidoarjo",
+    "tempat": "Aula Majapahit lantai 3 Badan Kepegawaian Daerah Kab. Sidoarjo",
+    "bidang_pic": "Kasubbag. Umpeg dan Sdr. Aries Darmaji",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261217-0000-4000-8000-000000000006",
+    "tanggal": "2026-12-17",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Rapat Koordinasi Persiapan Pelaksanaan Pengadaan TA 2027 (telah memulai proses pengisian SIRUP TA 2027)",
+    "tempat": "Ruang Rapat Delta Wicaksana (Ops Room) Sekretariat Daerah Kabupaten Sidoarjo, Jl. Gubernur Suryo No. 1 Sidoarjo",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261217-0000-4000-8000-000000000007",
+    "tanggal": "2026-12-17",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Bimbingan Teknis Pengelolaan Data Spasial dalam Mendukung Penyelenggaraan Jaringan Informasi Geospasial di Kabupaten Sidoarjo",
+    "tempat": "Ruang Rapat Pembangunan II Bappeda",
+    "bidang_pic": "Sdr. Nirma Rohmani dan Sdr. Dhito Tri Wahyudi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261217-0000-4000-8000-000000000008",
+    "tanggal": "2026-12-17",
+    "waktu": "13:00 WIB - Selesai",
+    "judul": "SCCD TTG – TALK TO GROW (Smart Community for Competency Development – Talk to Grow)",
+    "tempat": "Ruang Delta Cendekia BKD Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Choirul Hanafi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261217-0000-4000-8000-000000000009",
+    "tanggal": "2026-12-17",
+    "waktu": "14:00 WIB - Selesai",
+    "judul": "Sosialisasi, Edukasi, Simulasi Penanggulangan Bahaya Kebakaran",
+    "tempat": "SMA Negeri 1 Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
     "id": "20261216-0000-4000-8000-000000000001",
     "judul": "Edukasi Pemadam Kebakaran KB RA AL IHSAN Kedinding",
     "tanggal": "2026-12-16",
@@ -48,21 +300,489 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "status": "Terjadwal"
   },
   {
-    "id": "20261209-0000-4000-8000-000000000001",
-    "judul": "Kunjungan pengenalan pemadam kebakaran KB TK Islam Al Azhar 51",
-    "tanggal": "2026-12-09",
-    "waktu": "08:15 WIB - Selesai",
-    "tempat": "Pos Damkartmat Unit Buduran",
+    "id": "20261215-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-15",
+    "waktu": "07:30 WIB - Selesai",
+    "judul": "Pembelajaran Mitigasi Bencana dan Kesiapsiagaan Kebakaran",
+    "tempat": "SD Muhammadiyah 10 Balongbendo",
+    "bidang_pic": "Bid. PK dan Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261215-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-15",
+    "waktu": "07:30 WIB - Selesai",
+    "judul": "Pemotongan Kabel tidak berijin di Ruas Blurukidul (Lingkar Timur) - Sidoklumpuk",
+    "tempat": "Balai Desa Blurukidul",
     "bidang_pic": "Bid. Damkarmat",
     "status": "Terjadwal"
   },
   {
-    "id": "20261208-0000-4000-8000-000000000001",
-    "judul": "Kunjungan terkait edukasi pemadam kebakaran TK Muslimat NU Al Kholily",
-    "tanggal": "2026-12-08",
+    "id": "20261215-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-15",
     "waktu": "08:00 WIB - Selesai",
+    "judul": "Edukasi Pemadam Kebakaran",
     "tempat": "Pos Pemadam Kebakaran Unit Buduran",
     "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261215-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-15",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Pengenalan APAR, Teknik penggunaan APAR yang benar serta Praktik penanganan awal kebakaran",
+    "tempat": "Station Pemilahan Sungai Watch Waru Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261215-0000-4000-8000-000000000005",
+    "tanggal": "2026-12-15",
+    "waktu": "08:30 WIB - Selesai",
+    "judul": "Rapat Koordinasi Lintas Sektor Rencana Detail Tata Ruang Wilayah Perencanaan (RDTR Sidoarjo, Candi, dan Buduran)",
+    "tempat": "Zoom Meeting (Daring)",
+    "bidang_pic": "Kalaksa, Kabid PK dan staf",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261215-0000-4000-8000-000000000006",
+    "tanggal": "2026-12-15",
+    "waktu": "13:00 WIB - Selesai",
+    "judul": "SCCD TTG – TALK TO GROW (Smart Community for Competency Development – Talk to Grow)",
+    "tempat": "Ruang Delta Cendekia BKD Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Choirul Hanafi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261215-0000-4000-8000-000000000007",
+    "tanggal": "2026-12-15",
+    "waktu": "13:00 WIB - Selesai",
+    "judul": "Inspeksi Sarana Proteksi Kebakaran",
+    "tempat": "Kantor BPJS Kesehatan Cabang Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261215-0000-4000-8000-000000000008",
+    "tanggal": "2026-12-15",
+    "waktu": "15:00 WIB - Selesai",
+    "judul": "Sosialisasi Tanggap Bencana",
+    "tempat": "Ruang Rapat BPJS Kesehatan Cabang Sidoarjo",
+    "bidang_pic": "Bid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261214-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-14",
+    "waktu": "07:00 WIB - Selesai",
+    "judul": "Edukasi dan simulasi penanganan kedaruratan",
+    "tempat": "SMP Negeri 1 Sidoarjo",
+    "bidang_pic": "Kalaksa, Bid. PK dan Bid. KLRR",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261214-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-14",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Edukasi Keselamatan dan Pengenalan Pemadam Kebakaran",
+    "tempat": "Inspirasi Schools Sidoarjo oleh Pos Damkarmat Buduran",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261214-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-14",
+    "waktu": "08:30 WIB - Selesai",
+    "judul": "Kick Off Meeting Penyusunan RKPD Kabupaten Sidoarjo Tahun 2028",
+    "tempat": "Deka Hotel Jl. HR. Muhammad No.24, Surabaya Jawa Timur 60189",
+    "bidang_pic": "Kalaksa, Sdr. Dewi Andriani dan Sdr. Fiqqi Nur Imamah",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261214-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-14",
+    "waktu": "11:00 WIB - Selesai",
+    "judul": "Edukasi dan simulasi penanganan kebakaran",
+    "tempat": "SMP Negeri 1 Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261214-0000-4000-8000-000000000005",
+    "tanggal": "2026-12-14",
+    "waktu": "13:00 WIB - Selesai",
+    "judul": "SCCD TTG – TALK TO GROW (Smart Community for Competency Development – Talk to Grow)",
+    "tempat": "Ruang Delta Cendekia BKD Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Choirul Hanafi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261211-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-11",
+    "waktu": "07:30 WIB - Selesai",
+    "judul": "Kerja Bakti Bersama",
+    "tempat": "ex TK Dharmawanita dan sekitarnya",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261211-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-11",
+    "waktu": "07:30 WIB - Selesai",
+    "judul": "Peringatan Hari Ibu ke-98 Tahun 2026",
+    "tempat": "Pendopo Delta Wibawa",
+    "bidang_pic": "Kalaksa beserta Istri",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261211-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-11",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Rekonsiliasi Laporan BMD Tribulan IV Periode 1 Januari s/d. 30 November Tahun 2026",
+    "tempat": "Ruang Kerja Bidang Aset Lt.2 Kantor BPKAD Kab. Sidoarjo Jl. Pahlawan No. 56 Sidoarjo",
+    "bidang_pic": "Kasubbag. Umpeg dan Sdr. Achmad Tohir",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261211-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-11",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Sosialisasi Kegiatan Latihan Tanggap Darurat PERTAMINA Gas Negara",
+    "tempat": "Offtake Station Waru Jalan Nyi Cempo Bar, Medaeng Kulon, Kedungturi, Kec. Taman, Kab. Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261211-0000-4000-8000-000000000005",
+    "tanggal": "2026-12-11",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Edukasi terkait Pemadam Kebakaran PG Roudlotul Banat",
+    "tempat": "Pos Damkarmat Krian",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261211-0000-4000-8000-000000000006",
+    "tanggal": "2026-12-11",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Desk Indikator Kinerja Tahun 2027",
+    "tempat": "Ruang Rapat Pembangunan Bappeda Kab. Sidoarjo",
+    "bidang_pic": "Sdr. Dewi Andriani dan Sdr. Fiqqi Nur Imamah",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261211-0000-4000-8000-000000000007",
+    "tanggal": "2026-12-11",
+    "waktu": "08:30 WIB - Selesai",
+    "judul": "Peringatan Hari Ibu Tahun 2026 dan Launching Inovasi KAPEL ASN (Konseling Pendampingan Layanan Keluarga ASN)",
+    "tempat": "Pendopo Delta Wibawa",
+    "bidang_pic": "Plt. Sekretaris, Sdr. Ameliah dan Sdr. Khalimatus",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261211-0000-4000-8000-000000000008",
+    "tanggal": "2026-12-11",
+    "waktu": "08:30 WIB - Selesai",
+    "judul": "Focus Group Discussion (FGD) 2 Penyusunan RDTR dan KLHS WP Gedangan, WP Waru, WP Taman, dan WP Krian",
+    "tempat": "HARRIS Hotel & Conventions Gubeng Jl. Bangka No. 8-18, Kec. Gubeng, Surabaya, Jawa Timur 60281",
+    "bidang_pic": "Kabid. PK dan Sdr. Dyah Purnamasari",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-10",
+    "waktu": "07:30 - 16:00 WIB",
+    "judul": "Tes Profiling Talenta ASN Tahap 3 2026",
+    "tempat": "Lab. CBT lantai 2 BKD Kab. Sidoarjo",
+    "bidang_pic": "Sdr. Agus Sugiharto, Sdr. Choirul Anam, Sdr. Dhito Tri Wahyudi, Sdr. Kusnadi dan Sdr. Mistari",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-10",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Pembinaan Penegakan Disiplin dan Pengawasan Pegawai",
+    "tempat": "Ruang Rapat Delta Karya Setda",
+    "bidang_pic": "Kalaksa beserta Struktural dan Staf",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-10",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Webinar ASN AKSI Seri 5 Tahun 2026",
+    "tempat": "Zoom Meeting (ID: 81442725368 | Passcode: 123123 | YouTube channel: BKD Kabupaten Sidoarjo | Pendaftaran: https://deltaverse.sidoarjokab.go.id/katalog)",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-10",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Pelatihan Olahan Hasil Peternakan",
+    "tempat": "Lapangan Parkir Dinas Pangan dan Pertanian Kab. Sidoarjo",
+    "bidang_pic": "Sdr. Choirotun Nisa dan Sdr. Khalimatus",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-000000000005",
+    "tanggal": "2026-12-10",
+    "waktu": "08:30 WIB - Selesai",
+    "judul": "Rapat Koordinasi Pembahasan Perkiraan Cuaca dan Iklim Tahun 2027 dalam Rangka Optimasi Pengelolaan Sumber Daya Air untuk Mitigasi Bencana Banjir, Kekeringan dan Penyediaan Air Baku",
+    "tempat": "Ruang Rapat Pembangunan III Bappeda Kabupaten Sidoarjo, Jl. Sultan Agung No.13 Sidoarjo",
+    "bidang_pic": "Sdr. Dyah Purnamasari",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-000000000006",
+    "tanggal": "2026-12-10",
+    "waktu": "09:00 WIB - Selesai",
+    "judul": "Focus Group Discussion (FGD) 2 dan Konsultasi Publik 1 KLHS Revisi RTRW Kab. Sidoarjo",
+    "tempat": "Luminor Hotel Sidoarjo, Jl. Pahlawan, Jetis, Lemahputro, Kec. Sidoarjo",
+    "bidang_pic": "Kabid PK dan Sdr. Dyah Purnamasari",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-000000000007",
+    "tanggal": "2026-12-10",
+    "waktu": "10:00 WIB - Selesai",
+    "judul": "Sosialisasi Kegiatan Latihan Tanggap Darurat PERTAMINA Gas Negara",
+    "tempat": "The Alana Surabaya, Jl. Ketintang Baru I No. 10-12 Ketintang",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-000000000008",
+    "tanggal": "2026-12-10",
+    "waktu": "12:00 WIB - Selesai",
+    "judul": "Rapat Koordinasi Teknis Pelaksanaan Gladi dan Apel Akbar dalam rangka Hari Bela Negara dan Pengukuhan Aslinmas, Abpednas dan Srikandi Jaga Desa se-Jawa Timur",
+    "tempat": "Delta Karya Sekretariat Daerah Kabupaten Sidoarjo",
+    "bidang_pic": "Plt. Sekretaris",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-000000000009",
+    "tanggal": "2026-12-10",
+    "waktu": "12:30 WIB - Selesai",
+    "judul": "Penilaian Dokumen Addendum Andal dan RKL-RPL Kegiatan Pengembangan Perumahan Citra Garden Tahap 2 (Cluster Lake View) dengan pemrakarsa PT Cahaya Abaditama",
+    "tempat": "Ruang Rapat Dinas Lingkungan Hidup dan Kebersihan Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Dyah Purnamasari dan Sdr. Aries Darmaji",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-00000000000a",
+    "tanggal": "2026-12-10",
+    "waktu": "13:30 WIB - Selesai",
+    "judul": "Zoom meeting Kegiatan Cerdas Digital dengan tema “Peran Orangtua dalam Melindungi Anak dari Perundungan Siber” Dharma Wanita Persatuan Provinsi Jawa Timur bekerjasama dengan Dinas Kominfo Provinsi Jawa Timur",
+    "tempat": "Zoom Meeting (Daring)",
+    "bidang_pic": "Sdr. Khalimatus dan Sdr. Nur Aini",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261210-0000-4000-8000-00000000000b",
+    "tanggal": "2026-12-10",
+    "waktu": "13:30 WIB - Selesai",
+    "judul": "Penyuluhan Tenaga Pelatih Kendaraan Damkar",
+    "tempat": "Asrama Yonif TP 500/Ksatria Jenggala",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-09",
+    "waktu": "07:30 WIB - Selesai",
+    "judul": "Edukasi Penyebab, Pencegahan dan Tindakan Penyelamatan Kebakaran",
+    "tempat": "Lapangan Basket SMA Kristen Petra 4",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-09",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Pelaksanaan Ujian Dinas Tingkat II",
+    "tempat": "Ruang CBT, BKD Kab. Sidoarjo",
+    "bidang_pic": "Kabid. Damkarmat, Sdr. Kiya Sudarmawan dan Sdr. Andy Ainul Haqim",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-09",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Pelatihan Mitigasi Bencana Kebakaran",
+    "tempat": "Pusdik Sabhara Lemdiklat Polri",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-000000000005",
+    "tanggal": "2026-12-09",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Review dan Fasilitasi Proses Pengesahan Dokumen Rencana Tindak Darurat Bersama PPLS",
+    "tempat": "Ruang Rapat Sekretariat Daerah",
+    "bidang_pic": "Kalaksa, Kabid. PK, Sdr. Dyah Purnamasari dan Sdr. Agus Sugiharto",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-09",
+    "waktu": "08:15 WIB - Selesai",
+    "judul": "Kunjungan pengenalan pemadam kebakaran KB TK Islam Al Azhar 51",
+    "tempat": "Pos Damkarmat Unit Buduran",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-000000000006",
+    "tanggal": "2026-12-09",
+    "waktu": "08:30 WIB - Selesai",
+    "judul": "Focus Group Discussion (FGD) KLHS RDTR WP Sukodono",
+    "tempat": "Ruang Rapat Lt. 2 Dinas Lingkungan Hidup dan Kebersihan Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Dyah Purnamasari dan Sdr. Aries Darmaji",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-000000000007",
+    "tanggal": "2026-12-09",
+    "waktu": "09:00 WIB - Selesai",
+    "judul": "Permohonan studi dan konsultasi teknis penyusunan RISPKP",
+    "tempat": "Ruang Rapat BPBD Kab. Sidoarjo",
+    "bidang_pic": "Plt. Sekretaris dan Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-000000000008",
+    "tanggal": "2026-12-09",
+    "waktu": "09:00 WIB - Selesai",
+    "judul": "Pertemuan Kegiatan Rekonsiliasi Iuran Jaminan Kesehatan Peserta Penerimaan Pemerintah Non Pegawai Negeri (PPNPN) dan PPPK Paruh Waktu Sampai Dengan Bulan Desember Tahun 2026",
+    "tempat": "Aula Lantai 4 Kantor BPJS Kesehatan Cabang Sidoarjo",
+    "bidang_pic": "Sdr. Teguh Prasetyo dan Sdr. Khalimatus",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-000000000009",
+    "tanggal": "2026-12-09",
+    "waktu": "10:00 WIB - Selesai",
+    "judul": "Rakor Monitoring dan Evaluasi Program Jaminan Sosial Ketenagakerjaan sumber DBHCHT bagi Pekerja Rentan T.A 2026",
+    "tempat": "Fave Hotel Sidoarjo, Jl. Jenggolo No.15, Pucang, Kec. Sidoarjo, Kab. Sidoarjo",
+    "bidang_pic": "Sdr. Eko Fitrianto",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-00000000000a",
+    "tanggal": "2026-12-09",
+    "waktu": "13:00 WIB - Selesai",
+    "judul": "Focus Group Discussion (FGD) KLHS RDTR WP Wonoayu",
+    "tempat": "Ruang Rapat Lt. 2 Dinas Lingkungan Hidup dan Kebersihan Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Dyah Purnamasari dan Sdr. Aries Darmaji",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-00000000000b",
+    "tanggal": "2026-12-09",
+    "waktu": "13:00 WIB - Selesai",
+    "judul": "Studi Lapangan Mata Kuliah Sosiologi dan Perubahan Sosial dari Universitas Yudharta Pasuruan",
+    "tempat": "BPBD Kabupaten Sidoarjo",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261209-0000-4000-8000-00000000000c",
+    "tanggal": "2026-12-09",
+    "waktu": "19:00 WIB - Selesai",
+    "judul": "Bimbingan Teknis Mitigasi Bencana Hidrometeorologi (Angin Puting Beliung dan Banjir) Desa Durungbanjar",
+    "tempat": "Pendopo Balai Desa Durungbanjar Kecamatan Candi Kabupaten Sidoarjo",
+    "bidang_pic": "Kabid. PK dan staf",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261208-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-08",
+    "waktu": "07:00 WIB - Selesai",
+    "judul": "Gerakan Pangan Murah (GPM)",
+    "tempat": "Area Parkir Dinas Pangan Dan Pertanian Kabupaten Sidoarjo, Jl. Pahlawan Km 2 Sidoarjo",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261208-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-08",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Kunjungan terkait edukasi pemadam kebakaran TK Muslimat NU Al Kholily",
+    "tempat": "Pos Pemadam Kebakaran Unit Buduran",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261208-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-08",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Pelatihan Mitigasi Bencana Banjir bagi personil Pusdik Sabhara Lemdiklat Polri",
+    "tempat": "Pusdik Sabhara Lemdiklat Polri, Jalan Raya Porong 1, Porong, Sidoarjo",
+    "bidang_pic": "Kabid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261208-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-08",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Rapat Internal",
+    "tempat": "Ruang Rapat BPBD Kab. Sidoarjo",
+    "bidang_pic": "Kalaksa, Plt. Sekretaris, Seluruh Kabid, Kasubbag. Umpeg dan Keuangan",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261208-0000-4000-8000-000000000005",
+    "tanggal": "2026-12-08",
+    "waktu": "09:00 WIB - Selesai",
+    "judul": "Sosialisasi dan Pelatihan Penanganan Darurat serta Bantuan Pasca Bencana Desa Sruni Tahun 2026",
+    "tempat": "Balai Desa Sruni Jl. Nangka, Ds. Sruni Kec. Gedangan Kab. Sidoarjo",
+    "bidang_pic": "Bid. KLRR",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261208-0000-4000-8000-000000000006",
+    "tanggal": "2026-12-08",
+    "waktu": "09:00 WIB - Selesai",
+    "judul": "Inspeksi Rekomendasi Keselamatan Kebakaran",
+    "tempat": "1. CV. Eco Fiberglass Indonesia, Jl. Sawunggaling Timur RT. 24 RW. 05 Sambikerep Jemundo, Taman; 2. CV. Anugerah Energy Barokah, Sadang - Taman; 3. PT. Fastrata Buana, Jl. By Pass Krian KM 24 Desa Sidomojo Krian; 4. PT. Santos Jaya Abadi, Jl. Raya Panjunan KM 03 Sukodono Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261207-0000-4000-8000-000000000001",
+    "tanggal": "2026-12-07",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Rapat Koordinasi dan Sosialisasi Penilaian Indeks Kualitas Kebijakan (IKK)",
+    "tempat": "Villa Pemda Delta Loka, Prigen Pasuruan",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261207-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-07",
+    "waktu": "09:00 WIB - Selesai",
+    "judul": "Focus Group Discussion (FGD) KLHS RDTR WP Sedati",
+    "tempat": "Ruang Rapat Lt. 2 Dinas Lingkungan Hidup dan Kebersihan Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Dyah Purnamasari",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261207-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-07",
+    "waktu": "09:00 WIB - Selesai",
+    "judul": "Inspeksi Rekomendasi Keselamatan Kebakaran",
+    "tempat": "PT. Insera Sena, Jl. Veteran Lingkar Timur Wadungasih Buduran - Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261207-0000-4000-8000-000000000004",
+    "tanggal": "2026-12-07",
+    "waktu": "12:30 WIB - Selesai",
+    "judul": "Pengajian Ahad Pahing dengan tema: “Rajab: Momentum Menyucikan Hati Sebelum Bertemu Bulan Suci”",
+    "tempat": "Pendopo Delta Wibawa Kab. Sidoarjo",
+    "bidang_pic": "Sdr. Kusnadi",
     "status": "Terjadwal"
   },
   {
@@ -84,12 +804,30 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "status": "Terjadwal"
   },
   {
+    "id": "20261204-0000-4000-8000-000000000002",
+    "tanggal": "2026-12-04",
+    "waktu": "06:30 WIB - Selesai",
+    "judul": "Kerja Bakti pembersihan estetika Alun-Alun dan Apel Hakordia",
+    "tempat": "Alun-alun Sidoarjo",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
     "id": "20261204-0000-4000-8000-000000000001",
-    "judul": "Edukasi Pemadam Kebakaran PG RA TK Nur Jannah",
     "tanggal": "2026-12-04",
     "waktu": "08:00 WIB - Selesai",
+    "judul": "Edukasi Pemadam Kebakaran PG RA TK Nur Jannah",
     "tempat": "Menunggu konfirmasi",
     "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261204-0000-4000-8000-000000000003",
+    "tanggal": "2026-12-04",
+    "waktu": "08:00 WIB - Selesai",
+    "judul": "Musyawarah Besar V FPRB Jatim Tahun 2026",
+    "tempat": "Balai Besar Penjamin Mutu Pendidikan (BBPMP) Provinsi Jawa Timur, Jl. Ketintang Wiyata No.15, Ketintang, Gayungan, Surabaya",
+    "bidang_pic": "Kabid. PK dan Sdr. Agus Sugiharto",
     "status": "Terjadwal"
   },
   {
@@ -534,6 +1272,15 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "status": "Terjadwal"
   },
   {
+    "id": "20261127-0000-4000-8000-00000000000b",
+    "judul": "Rapat Evaluasi dan Analisis Media Monitoring Isu Strategis Daerah Mingguan ke-4Periode Bulan November2026 secara zoom meeting",
+    "tanggal": "2026-11-27",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring) - Meeting ID: 970 7003 8105; Passcode: pikom https://zoom.us/j/97070038105?pwd=Ftcia7ofHoNtUrn58aDay2TgKPiAHU.1",
+    "bidang_pic": "Pusdalops/Admin Medsos",
+    "status": "Terjadwal"
+  },
+  {
     "id": "20261127-0000-4000-8000-000000000009",
     "judul": "Apel Kesiapsiagaan Nasional Antisipasi Potensi Bencana Hidrometeorologi Tahun 2026",
     "tanggal": "2026-11-27",
@@ -549,15 +1296,6 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "waktu": "08:30 WIB - Selesai",
     "tempat": "Zoom Meeting (Daring) - https://us06web.zoom.us/j/84473084453?pwd meeting ID: 844 7308 4453 passcode: dashboard",
     "bidang_pic": "Sdr. Pusdatin",
-    "status": "Terjadwal"
-  },
-  {
-    "id": "20261127-0000-4000-8000-00000000000b",
-    "judul": "Rapat Evaluasi dan Analisis Media Monitoring Isu Strategis Daerah Mingguan ke-4Periode Bulan November2026 secara zoom meeting",
-    "tanggal": "2026-11-27",
-    "waktu": "08:00 WIB - Selesai",
-    "tempat": "Zoom Meeting (Daring) - Meeting ID: 970 7003 8105; Passcode: pikom https://zoom.us/j/97070038105?pwd=Ftcia7ofHoNtUrn58aDay2TgKPiAHU.1",
-    "bidang_pic": "Pusdalops/Admin Medsos",
     "status": "Terjadwal"
   },
   {
@@ -1713,6 +2451,15 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "status": "Terjadwal"
   },
   {
+    "id": "20261109-0000-4000-8000-000000000007",
+    "judul": "Pelatihan Pemanfaatan AI di Pemerintahan (Diundur menjadi 16 s.d. 19 November 2026)",
+    "tanggal": "2026-11-09",
+    "waktu": "07:30 - 17:00 WIB",
+    "tempat": "Ruang Kelas Delta Dewantara, Badan Kepegawaian Daerah Kabupaten Sidoarjo",
+    "bidang_pic": "Kasubbag. Umpeg",
+    "status": "Dibatalkan"
+  },
+  {
     "id": "20261109-0000-4000-8000-000000000002",
     "judul": "Rapat Dinas dengan Bapak Bupati dan Ibu Wakil Bupati",
     "tanggal": "2026-11-09",
@@ -1756,15 +2503,6 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "tempat": "Menunggu konfirmasi",
     "bidang_pic": "Sdr. Endang Paryati",
     "status": "Terjadwal"
-  },
-  {
-    "id": "20261109-0000-4000-8000-000000000007",
-    "judul": "Pelatihan Pemanfaatan AI di Pemerintahan (Diundur menjadi 16 s.d. 19 November 2026)",
-    "tanggal": "2026-11-09",
-    "waktu": "07:30 - 17:00 WIB",
-    "tempat": "Ruang Kelas Delta Dewantara, Badan Kepegawaian Daerah Kabupaten Sidoarjo",
-    "bidang_pic": "Kasubbag. Umpeg",
-    "status": "Dibatalkan"
   },
   {
     "id": "20261107-0000-4000-8000-000000000001",
@@ -2116,8 +2854,1199 @@ export const PRESET_AGENDAS_NOV2026_JAN2027: PresetAgendaSeedRow[] = [
     "tempat": "Pendopo Belakang Delta Wibawa",
     "bidang_pic": "Kalaksa",
     "status": "Terjadwal"
+  },
+  {
+    "id": "20261031-0000-4000-8000-000000000001",
+    "judul": "Pelatihan Pemadam Kebakaran",
+    "tanggal": "2026-10-31",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Lazimu (SMA Muhammadiyah 2 Sidoarjo), Jl. Mojopahit Sidoarjo",
+    "bidang_pic": "Sdr. Sugeng Priyo",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261031-0000-4000-8000-000000000002",
+    "judul": "Pengajian Malam Ahad Pahing (Ditunda)",
+    "tanggal": "2026-10-31",
+    "waktu": "19:00 WIB - Selesai",
+    "tempat": "Pendopo Delta Wibawa",
+    "bidang_pic": "Kalaksa beserta Istri dan anggota DWP perwakilan 5 orang",
+    "status": "Dibatalkan"
+  },
+  {
+    "id": "20261030-0000-4000-8000-000000000001",
+    "judul": "Senam Bersama ASN",
+    "tanggal": "2026-10-30",
+    "waktu": "06:30 WIB - Selesai",
+    "tempat": "ALun-alun Sidoarjo",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261030-0000-4000-8000-000000000002",
+    "judul": "Rapat Monitoring Isu Strategis Daerah Mingguan",
+    "tanggal": "2026-10-30",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring) (Link: Meeting ID: 970 7003 8105; Passcode: pikom https://zoom.us/j/97070038105?pwd=Ftcia7ofHoNtUrn58aDay2TgKPiAHU.1)",
+    "bidang_pic": "Pusdalops",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261030-0000-4000-8000-000000000003",
+    "judul": "Rakor Pembahasan Persiapan Penerapan Kecerdasan Artifisial Berbasis Geospasial pada Aplikasi Dashboard bersama Tim Ahli",
+    "tanggal": "2026-10-30",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring) (meeting ID: 872 2784 3961 passcode : dashboard)",
+    "bidang_pic": "Sdr. Nirma Rohmani",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261030-0000-4000-8000-000000000004",
+    "judul": "Desk Progress Pengendalian dan Evaluasi Pelaksanaan Anggaran Tahun 2026",
+    "tanggal": "2026-10-30",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Villa Delta Loka, Prigen, Pasuruan",
+    "bidang_pic": "Plt. Sekretaris dan Sdr. Teguh Prasetyo",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261030-0000-4000-8000-000000000005",
+    "judul": "Penyampaian Pandangan Umum Fraksi-Fraksi DPRD Kabupaten Sidoarjo terhadap Raperda Kabupaten Sidoarjo tentang APBD Tahun Anggaran 2027",
+    "tanggal": "2026-10-30",
+    "waktu": "13:00 WIB - Selesai",
+    "tempat": "Ruang Sidang Paripurna DPRD Kabupaten Sidoarjo Jalan Sultan Agung Nomor 39 Sidoarjo",
+    "bidang_pic": "Sekretariat BPBD",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261029-0000-4000-8000-000000000001",
+    "judul": "Bimbingan Teknis dan Pelatihan Fire Safety serta Penanganan Keadaan Darurat dengan tema “Fire Fighter Survival Training”",
+    "tanggal": "2026-10-29",
+    "waktu": "06:00 WIB - Selesai",
+    "tempat": "Gedung Diklat Claket Dusun Claket, Kecamatan Pacet, Kabupaten Mojokerto",
+    "bidang_pic": "Sdr. Andri Duwi Septian dan Sdr. Rochmansyah Marsula Ardian, S.M.",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261029-0000-4000-8000-000000000002",
+    "judul": "Webinar ASN Belajar Seri 39",
+    "tanggal": "2026-10-29",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring) - Live Streaming YouTube BPSDM JATIM TV Link (Pendaftaran, Zoom, Virtual Background) [https://semestabangkom.id]",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261029-0000-4000-8000-000000000003",
+    "judul": "Diseminasi Hasil Kegiatan Feasibility Assessment of Blue Carbon Project Development in Bangka Belitung and East Java (COAST Project)",
+    "tanggal": "2026-10-29",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring) - tautan Zoom : https://piarea.link/zoomdiseminasibluecarbonMeeting ID: 827 9157 8026 Passcode: bluecarbon",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261029-0000-4000-8000-000000000004",
+    "judul": "Sosialisasi Implementasi Sistem Pengadaan Secara Elektronik (SPSE) Versi 5",
+    "tanggal": "2026-10-29",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring) (Tautan rapat : https://bit.ly/SosialisasiSPSEv5TahapI Meeting ID : 491 487 356 252 322 Passcode : Bw3Pf7Em)",
+    "bidang_pic": "PPKom, Bendahara Pengeluaran, staf admin pengadaan",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261028-0000-4000-8000-000000000001",
+    "judul": "Bimbingan Teknis dan Pelatihan Fire Safety serta Penanganan Keadaan Darurat dengan tema “Fire Fighter Survival Training”",
+    "tanggal": "2026-10-28",
+    "waktu": "06:00 WIB - Selesai",
+    "tempat": "Gedung Diklat Claket Dusun Claket, Kecamatan Pacet, Kabupaten Mojokerto",
+    "bidang_pic": "Sdr. Andri Duwi Septian dan Sdr. Rochmansyah Marsula Ardian, S.M.",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261028-0000-4000-8000-000000000002",
+    "judul": "Upacara Peringatan Hari Sumpah Pemuda ke - 98 Tahun 2026",
+    "tanggal": "2026-10-28",
+    "waktu": "07:00 WIB - Selesai",
+    "tempat": "Alun - Alun Kabupaten Sidoarjo memakai PSL",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261028-0000-4000-8000-000000000003",
+    "judul": "Desk Optimalisasi Pelaksanaan Pengentasan Kemiskinan dan Penghapusan Kemiskinan Ekstrem (OPPKE) Semester 2 Tahun 2026",
+    "tanggal": "2026-10-28",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Ruang Rapat Pembangunan IV Badan Perencanaan Pembangunan Daerah Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Endang Paryati dan Sdr. Dewi Andriani",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261028-0000-4000-8000-000000000004",
+    "judul": "Sosialisasi dan Simulasi Kebakaran",
+    "tanggal": "2026-10-28",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Kantor Telkom Sidoarjo, Jl. Ahmad Yani No.14 Sidokumpul Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261028-0000-4000-8000-000000000005",
+    "judul": "Ijin kunjungan pemadam kebakaran",
+    "tanggal": "2026-10-28",
+    "waktu": "09:30 WIB - Selesai",
+    "tempat": "Pos Damkar Krian",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261028-0000-4000-8000-000000000006",
+    "judul": "Tinjau Lapangan oleh BPBD Provinsi Jatim terkait bantuan Rehabilitasi dan Rekonstruksi Tahun 2026",
+    "tanggal": "2026-10-28",
+    "waktu": "10:00 WIB - Selesai",
+    "tempat": "Kantor BPBD Kab. Sidoarjo",
+    "bidang_pic": "Bid. KLRR",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261028-0000-4000-8000-000000000007",
+    "judul": "Penghargaan Parahita Ekapraya (PPE) akan dilaksanakan Verifikasi Lapangan Pengarusutamaan Gender (PUG) Kabupaten Sidoarjo Tahun 2026 oleh Tim Verifikasi Pusat",
+    "tanggal": "2026-10-28",
+    "waktu": "12:00 WIB - Selesai",
+    "tempat": "Pendopo Delta Wibawa (belakang) Kabupaten Sidoarjo Jl. Cokronegoro No. 1 Sidoarjo",
+    "bidang_pic": "Sdr. Endang Paryati dan Sdr. Dewi Andriani",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261028-0000-4000-8000-000000000008",
+    "judul": "Simulasi Penanggulangan Bencana Kebakaran",
+    "tanggal": "2026-10-28",
+    "waktu": "13:00 WIB - Selesai",
+    "tempat": "Aula Puskesmas Sidoarjo Lt 2, Jl. dr. Soetomo No. 14 Magersari Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261027-0000-4000-8000-000000000001",
+    "judul": "Bimbingan Teknis dan Pelatihan Fire Safety serta Penanganan Keadaan Darurat dengan tema “Fire Fighter Survival Training”",
+    "tanggal": "2026-10-27",
+    "waktu": "07:30 WIB - Selesai",
+    "tempat": "Gedung Diklat Claket Dusun Claket, Kecamatan Pacet, Kabupaten Mojokerto",
+    "bidang_pic": "Sdr. Andri Duwi Septian dan Sdr. Rochmansyah Marsula Ardian, S.M.",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261027-0000-4000-8000-000000000002",
+    "judul": "Kunjungan Kerja Komisi B DPRD Kota Batu",
+    "tanggal": "2026-10-27",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "BPBD Kab. Sidoarjo tentang Kesiapsiagaan Sarana, Prasarana, dan Sumber Daya Pemadam Kebakaran dalam Penanggulangan Bencana Kebakaran",
+    "bidang_pic": "Sekretaris, Kabid. Damkarmat dan staf",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261027-0000-4000-8000-000000000003",
+    "judul": "Kunjungan ke BPBD Belajar tentang Tanggap Bencana",
+    "tanggal": "2026-10-27",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "BPBD Kab. Sidoarjo",
+    "bidang_pic": "Bid. PK dan tim",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261027-0000-4000-8000-000000000004",
+    "judul": "Diskusi terkait Review dan Fasilitasi Proses Pengesahan Dokumen Rencana Tindak Darurat (PPLS dan opd terkait)",
+    "tanggal": "2026-10-27",
+    "waktu": "10:00 WIB - Selesai",
+    "tempat": "Ruang Rapat BPBD Kab. Sidoarjo",
+    "bidang_pic": "Kalaksa, Kabid. PK, Kabid. KLRR, dan Analis Kebencanaan",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261026-0000-4000-8000-000000000001",
+    "judul": "Inspeksi Rekomendasi Keselamatan Kebakaran",
+    "tanggal": "2026-10-26",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "PT. Integra Indocabinet, Tbk, Jl. Raya Industri No. 678 Betro, Sedati –Sidoarjo dan Samuel Marco Gunawan, Jl. Brigjen Katamso No. 265, Janti Waru -Sidoarjo",
+    "bidang_pic": "Tim Bidang Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261026-0000-4000-8000-000000000002",
+    "judul": "Rapat Koordinasi Evaluasi Pelaksanaan Anggaran Tahun 2026",
+    "tanggal": "2026-10-26",
+    "waktu": "10:00 WIB - Selesai",
+    "tempat": "Ruang Rapat Ops Room Sekretariat Daerah Kabupaten Sidoarjo",
+    "bidang_pic": "Plt. Sekretaris",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261023-0000-4000-8000-000000000001",
+    "judul": "Senam Bersama ASN",
+    "tanggal": "2026-10-23",
+    "waktu": "06:30 WIB - Selesai",
+    "tempat": "Alun-alun Sidoarjo",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261023-0000-4000-8000-000000000002",
+    "judul": "Pelatihan Pengkajian Kebutuhan Pascabencana Provinsi Jawa Timur Angkatan I dan II Tahun 2026",
+    "tanggal": "2026-10-23",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Hotel Harris Gubeng Surabaya Jl.Bangka No.08-18, Gubeng, Kec.Gubeng, Surabaya",
+    "bidang_pic": "Sdr. Kusnadi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261023-0000-4000-8000-000000000003",
+    "judul": "Saran dan Masukan Raperda Penyelenggaraan Ketertiban Umum dan Ketentraman Masyarakat serta Perlindungan Masyarakat",
+    "tanggal": "2026-10-23",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Ruang Rapat BPBD Kab. Sidoarjo",
+    "bidang_pic": "Sekretaris, Kabid KLRR, Kabid PK, Kabid Damkarmat, Fungsional Analis Kebencanaan dan Fungsional Analis Kebakaran",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261023-0000-4000-8000-000000000004",
+    "judul": "Bimbingan Teknis Fasilitator Rencana Kontingensi (Renkon) dan Rencana Penanggulangan Kedaruratan Bencana (RPKB)",
+    "tanggal": "2026-10-23",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Rayz UMM Hotel, Malang Jalan Raya Sengkaling, Mulyoagung - DAU Kab. Malang",
+    "bidang_pic": "Sdr. Muhammad Ilham Maulana dan Sdr. Sucahyono",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261023-0000-4000-8000-000000000005",
+    "judul": "Rapat Kunjungan Kerja Kepala BNPB dalam rangka Koordinasi Penanganan Bencana Jawa Timur",
+    "tanggal": "2026-10-23",
+    "waktu": "10:00 WIB - Selesai",
+    "tempat": "Ruang Rapat Utama Balai Kota Among Tani Gedung A lt. 5, Jl. Panglima Sudirman No.507, Pesanggrahan, Kec. Batu, Kota Batu",
+    "bidang_pic": "Kalaksa, Sdr. Khalimatus dan Sdr. Kukuh Admono",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261023-0000-4000-8000-000000000006",
+    "judul": "Pembahasan BTT untuk Bantuan Sembako Bagi Warga Berpenghasilan Rendah dan Rentan Sosial Ekonomi",
+    "tanggal": "2026-10-23",
+    "waktu": "13:00 WIB - Selesai",
+    "tempat": "Ruang Rapat BPKAD Kabupaten Sidoarjo",
+    "bidang_pic": "Bid. KLRR",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-000000000001",
+    "judul": "Upacara Peringatan Hari Santri Tahun 2026",
+    "tanggal": "2026-10-22",
+    "waktu": "07:00 WIB - Selesai",
+    "tempat": "Alun –Alun Sidoarjo",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-000000000002",
+    "judul": "Apel Pagi dan kegiatan Zikir, sholawat, munajad, doa bersama",
+    "tanggal": "2026-10-22",
+    "waktu": "07:30 WIB - Selesai",
+    "tempat": "halaman Kantor BPBD Kab. Sidoarjo *Memakai Baju Muslim Putih",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-000000000003",
+    "judul": "Pelatihan Pengkajian Kebutuhan Pascabencana Provinsi Jawa Timur Angkatan I dan II Tahun 2026",
+    "tanggal": "2026-10-22",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Hotel Harris Gubeng Surabaya Jl.Bangka No.08-18, Gubeng, Kec.Gubeng, Surabaya",
+    "bidang_pic": "Sdr. Kusnadi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-000000000004",
+    "judul": "Inspeksi Rekomendasi Keselamatan Kebakaran",
+    "tanggal": "2026-10-22",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "PT. Super Dry Marine dan PT. Indraco Suncity Waterpark",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-000000000005",
+    "judul": "Sosialisasi Pendaftaran Anggota Keluarga Tambahan dan Alih Segmen Pendaftaran BLUD",
+    "tanggal": "2026-10-22",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Favehotel Sidoarjo Jl. Jenggolo No.15, Pucang, Kecamatan Sidoarjo, Kabupaten Sidoarjo, Jawa Timur 61219",
+    "bidang_pic": "Sdr. Aries Darmaji",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-000000000006",
+    "judul": "Bimbingan Teknis Fasilitator Rencana Kontingensi (Renkon) dan Rencana Penanggulangan Kedaruratan Bencana (RPKB)",
+    "tanggal": "2026-10-22",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Rayz UMM Hotel, Malang Jalan Raya Sengkaling, Mulyoagung - DAU Kab. Malang",
+    "bidang_pic": "Sdr. Muhammad Ilham Maulana dan Sdr. Sucahyono",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-000000000007",
+    "judul": "Kegiatan Desa Tangguh Bencana",
+    "tanggal": "2026-10-22",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Desa Sawohan Kecamatan Buduran",
+    "bidang_pic": "Tim Bid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-000000000008",
+    "judul": "Edukasi Kebakaran",
+    "tanggal": "2026-10-22",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Desa Entalsewu",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-000000000009",
+    "judul": "Pembahasan Raperda tentang Penyelenggaraan Ketertiban Umum dan Ketentraman Masyarakat serta Pelindungan Masyarakat, dengan 6Tertib",
+    "tanggal": "2026-10-22",
+    "waktu": "10:00 WIB - Selesai",
+    "tempat": "Menunggu konfirmasi",
+    "bidang_pic": "Kalaksa, Kabid dan Analis Bencana",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-00000000000a",
+    "judul": "Persiapan Verifikasi Lapangan Evaluasi Penyelenggaraan Pengarusutamaan Gender (PUG) Tahun 2024 dan 2025 untuk Penghargaaan Parahita Ekapraya (PPE) Tahun 2026",
+    "tanggal": "2026-10-22",
+    "waktu": "12:00 WIB - Selesai",
+    "tempat": "Ruang Rapat Pembangunan 1 dan 2 Bappeda Kabupaten Sidoarjo, Jl. Sultan Agung No. 13. Sidoarjo",
+    "bidang_pic": "Sdr. Endang Paryati",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261022-0000-4000-8000-00000000000b",
+    "judul": "Silaturrahmi Kepala Daerah dan Jajaran Pimpinan di Lingkungan Pemerintah Kabupaten Sidoarjo dengan Bpk. Kapolresta Sidoarjo",
+    "tanggal": "2026-10-22",
+    "waktu": "12:00 WIB - Selesai",
+    "tempat": "Ruang Transit Pendopo Delta Wibawa",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261021-0000-4000-8000-000000000001",
+    "judul": "Safari Santri ke Pondok Pesantren Manbaul Hikam",
+    "tanggal": "2026-10-21",
+    "waktu": "05:15 WIB - Selesai",
+    "tempat": "Titik kumpul di Pendopo Delta Wibawa Kabupaten Sidoarjo",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261021-0000-4000-8000-000000000002",
+    "judul": "Verifikasi Lapangan Lomba Pesantren Sehat Tahun 2026",
+    "tanggal": "2026-10-21",
+    "waktu": "07:00 WIB - Selesai",
+    "tempat": "Pondok Pesantren Darul Fikri Putri (Sarirogo RT. 14 / RW. 03, Kecamatan Sidoarjo)",
+    "bidang_pic": "Sdr. Aries Darmaji",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261021-0000-4000-8000-000000000003",
+    "judul": "Kegiatan Desa Tangguh Bencana",
+    "tanggal": "2026-10-21",
+    "waktu": "07:45 WIB - Selesai",
+    "tempat": "Desa Sawohan Kecamatan Buduran",
+    "bidang_pic": "Tim Bid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261021-0000-4000-8000-000000000004",
+    "judul": "Pelatihan Pengkajian Kebutuhan Pascabencana Provinsi Jawa Timur Angkatan I dan II Tahun 2026",
+    "tanggal": "2026-10-21",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Hotel Harris Gubeng Surabaya Jl.Bangka No.08-18, Gubeng, Kec.Gubeng, Surabaya",
+    "bidang_pic": "Sdr. Kusnadi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261021-0000-4000-8000-000000000005",
+    "judul": "Inspeksi Rekomendasi Keselamatan Kebakaran",
+    "tanggal": "2026-10-21",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "PT. Yamamori Indonesia dan PT. Eloda Mitra, Komplek Industri dan Pergudangan Sinar Buduran",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261021-0000-4000-8000-000000000006",
+    "judul": "Bimbingan Teknis Fasilitator Rencana Kontingensi (Renkon) dan Rencana Penanggulangan Kedaruratan Bencana (RPKB)",
+    "tanggal": "2026-10-21",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Rayz UMM Hotel, Malang Jalan Raya Sengkaling, Mulyoagung - DAU Kab. Malang",
+    "bidang_pic": "Sdr. Muhammad Ilham Maulana dan Sdr. Sucahyono",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261021-0000-4000-8000-000000000007",
+    "judul": "Kegiatan Pembentukan Desa Tangguh Bencana",
+    "tanggal": "2026-10-21",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Desa Sawohan Kecamatan Buduran",
+    "bidang_pic": "Tim Bid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261021-0000-4000-8000-000000000008",
+    "judul": "Pembayaran dan Pengurusan STNK Kendaraan Dinas Kalaksa",
+    "tanggal": "2026-10-21",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Kantor Samsat Sidoarjo Jl. Raya Cemengkalang No.12 Ngemplak Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Muhammad Rizal Priyaga dan Sdr. Choirotun Nisa'",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261021-0000-4000-8000-000000000009",
+    "judul": "Undangan Paripurna",
+    "tanggal": "2026-10-21",
+    "waktu": "13:00 WIB - Selesai",
+    "tempat": "Ruang Sidang Paripurna DPRD Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Endang Paryati",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261021-0000-4000-8000-00000000000a",
+    "judul": "Munajat Raya untuk Indonesia",
+    "tanggal": "2026-10-21",
+    "waktu": "19:00 WIB - Selesai",
+    "tempat": "Pendopo Delta Wibawa",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-000000000001",
+    "judul": "Rekon Laporan Keuangan Triwulan 3 TA 2026",
+    "tanggal": "2026-10-20",
+    "waktu": "07:30 - 16:00 WIB",
+    "tempat": "Villa Pemda Delta Loka -Prigen Pasuruan",
+    "bidang_pic": "Sdr. Sri Utami, Sdr. Teguh Prasetyo dan Sdr. Choirotun Nisa'",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-000000000002",
+    "judul": "Kegiatan Desa Tangguh Bencana",
+    "tanggal": "2026-10-20",
+    "waktu": "07:45 WIB - Selesai",
+    "tempat": "Desa Sawohan Kecamatan Buduran",
+    "bidang_pic": "Tim Bid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-000000000006",
+    "judul": "Webinar ASN AKSI Seri 4 Tahun 2026",
+    "tanggal": "2026-10-20",
+    "waktu": "08:00 - 11:00 WIB",
+    "tempat": "Zoom Meeting (Daring) - Zoom Meeting ID: 827 0267 5077 Passcode: 123123 Live Streaming YouTube: BKD Kabupaten Sidoarjo 🔗 Link Akses Webinar: https://linktr.ee/asnaksisda",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-000000000003",
+    "judul": "Rekonsiliasi BMD Tribulan III TA.2026 dengan Pelaksana Fungsi Akuntansi",
+    "tanggal": "2026-10-20",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Villa Pemda Delta Loka Kecamatan Prigen, Kabupaten Pasuruan",
+    "bidang_pic": "Kasubbag. Umpeg dan Sdr. Ahmad Tohir",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-000000000004",
+    "judul": "Kegiatan Simulasi Pencegahan dan Penanggulangan Kebakaran",
+    "tanggal": "2026-10-20",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Kantor PPLS –Pos BA, Jalan Raya Porong Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-000000000005",
+    "judul": "Sosialisasi Standar Teknis Penyediaan dan Rehabilitasi Rumah kepada Masyarakat Terdampak Bencana",
+    "tanggal": "2026-10-20",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Meeting Room Lantai 5, Hotel 99 by VRV Jl.Mayjend Panjaitan 191 Kota Malang",
+    "bidang_pic": "Sdr. Dhito Tri Wahyudi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-000000000007",
+    "judul": "Pelatihan Pengkajian Kebutuhan Pascabencana Provinsi Jawa Timur Angkatan I dan II Tahun 2026",
+    "tanggal": "2026-10-20",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Hotel Harris Gubeng Surabaya Jl.Bangka No.08-18, Gubeng, Kec.Gubeng, Surabaya",
+    "bidang_pic": "Sdr. Kusnadi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-000000000008",
+    "judul": "Rapat Koordinasi Persiapan Verifikasi Lapangan Lomba Pesantren Sehat Tahun 2026",
+    "tanggal": "2026-10-20",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring) - ID Meeting : 825 9257 9545 Passcode: 365560 Link Zoom : https://us06web.zoom.us/j/82592579545?pwd=bKzmBIiLYRiJfuELh9t1ypNvBAIS6K.1",
+    "bidang_pic": "Sdr. Muhammad Ilham Maulana",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-000000000009",
+    "judul": "Sambutan dan Materi Pengurangan Risiko Bencana (PRB) Berbasis Komunitas/Masyarakat",
+    "tanggal": "2026-10-20",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Desa Sawohan Kecamatan Buduran",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-00000000000a",
+    "judul": "Audiensi Dengan Seluruh Kepala Desa Kecamatan Tulangan",
+    "tanggal": "2026-10-20",
+    "waktu": "11:00 WIB - Selesai",
+    "tempat": "OPS Room Bersama Bapak Bupati Sidoarjo, Pendamping, Asisten II, Ka DPUBM, Ka DPMD, Ka DLHK dan Ka BPBD",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-00000000000b",
+    "judul": "Audiensi Dengan Seluruh Kepala Desa Kecamatan Wonoayu",
+    "tanggal": "2026-10-20",
+    "waktu": "12:00 WIB - Selesai",
+    "tempat": "OPS Room, Pendamping, Asisten II, Ka DPUBM, Ka DPMD, Ka DLHK, Ka BPBD",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-00000000000c",
+    "judul": "Rapat Koordinasi Technical Meeting Pelaksanaan Kegiatan Gowes Djadoel Nusantara",
+    "tanggal": "2026-10-20",
+    "waktu": "13:00 WIB - Selesai",
+    "tempat": "Youth Centre -Gedung CDISPORAPAR Kab. Sidoarjo, Jl. Sultan Agung No. 34 Sidoarjo",
+    "bidang_pic": "Sdr. Endang Paryati",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261020-0000-4000-8000-00000000000d",
+    "judul": "Do'a Bersama Kebansaan Lintas Agama",
+    "tanggal": "2026-10-20",
+    "waktu": "18:30 WIB - Selesai",
+    "tempat": "Pendopo Delta Wibawa",
+    "bidang_pic": "Perwakilan staf",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261019-0000-4000-8000-000000000001",
+    "judul": "Manajemen Risiko Bencana di Pesantren dan praktek tanggap bencana",
+    "tanggal": "2026-10-19",
+    "waktu": "07:00 WIB - Selesai",
+    "tempat": "Pondok Pesantren Darul Fikri Putri (Sarirogo RT. 14 / RW. 03, Kecamatan Sidoarjo)",
+    "bidang_pic": "Sdr. Hamdan Maulana A",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261019-0000-4000-8000-000000000002",
+    "judul": "Pelatihan Pengkajian Kebutuhan Pascabencana Provinsi Jawa Timur Angkatan I dan II Tahun 2026",
+    "tanggal": "2026-10-19",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Hotel Harris Gubeng Surabaya Jl.Bangka No.08-18,Gubeng, Kec.Gubeng,Surabaya",
+    "bidang_pic": "Sdr. Kusnadi dan Sdr. Ali Ridho (Agen Bencana Sidoarjo)",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261019-0000-4000-8000-000000000003",
+    "judul": "Sosialisasi pembentukan klaster logistik kepada kelompok unsur pentahelix (Pemerintah, Masyarakat, Dunia Usaha, Akademisi, Media)",
+    "tanggal": "2026-10-19",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Menunggu konfirmasi",
+    "bidang_pic": "Sdr. Dhito Tri Wahyudi dan Sdr. Sucahyono",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261019-0000-4000-8000-000000000004",
+    "judul": "Sosialisasi Tata Kelola Pokok-Pokok Pikiran DPRD",
+    "tanggal": "2026-10-19",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "The Sun Hotel Sidoarjo, Jl. Pahlawan Nomor 1 Sidokumpul, Kecamatan Sidoarjo, Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Plt. Sekretaris",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261019-0000-4000-8000-000000000005",
+    "judul": "Rapat Koordinasi Kegiatan ASi BERLIAN (Anak Sidoarjo Beriman, Energik, Riang, Terlindungi, Independen, Kreatif dan Nalar Kritis) Tahun 2026",
+    "tanggal": "2026-10-19",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Aula UKS Dinas Pendidikan dan Kebudayaan Kabupaten Sidoarjo, Jl. Pahlawan No.04, Jati,Sidoarjo",
+    "bidang_pic": "Sdr. Aries Darmaji",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261019-0000-4000-8000-000000000006",
+    "judul": "Pembukaan Pelatihan Pengkajian Kebutuhan Pascabencana Provinsi Jawa Timur Angkatan I dan II Tahun 2026",
+    "tanggal": "2026-10-19",
+    "waktu": "10:00 WIB - Selesai",
+    "tempat": "Hotel Harris Gubeng Surabaya Jl.Bangka No.08-18,Gubeng, Kec.Gubeng, Surabaya *Mengenakan seragam oranye*",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261019-0000-4000-8000-000000000007",
+    "judul": "Sidak Bersama Bupati Sidoarjo terkait Pasca Kebakaran",
+    "tanggal": "2026-10-19",
+    "waktu": "15:30 WIB - Selesai",
+    "tempat": "KB/TK Chairina Kecamatan Tarik (https://maps.app.goo.gl/NDU1NSgywiiB64bi9)",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261019-0000-4000-8000-000000000008",
+    "judul": "Sidak Bersama Bupati Sidoarjo terkait Pasca Kebakaran",
+    "tanggal": "2026-10-19",
+    "waktu": "16:00 WIB - Selesai",
+    "tempat": "Dsn.Klagen RT.02/ RW.04 Tropodo Kec. Krian (https://maps.app.goo.gl/3cHJn7cx2daoBf8v8)",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261017-0000-4000-8000-000000000001",
+    "judul": "Kegiatan Sekolah Gempa Bumi",
+    "tanggal": "2026-10-17",
+    "waktu": "07:30 WIB - Selesai",
+    "tempat": "Pendopo Sidoarjo",
+    "bidang_pic": "Kalaksa, Sdr. SUcahyono, Sdr. Anang Fauzi dan Sdr. Faex",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261017-0000-4000-8000-000000000002",
+    "judul": "Pembukaan Sekolah Lapang Gempa Bumi (SLG) Tahun 2026",
+    "tanggal": "2026-10-17",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Pendopo Delta Wibawa Bagian Belakang Setda Sidoarjo Jl. Gubernur Suryo No. 1 Gajah Timur Magersari Kecamatan Sidoarjo Kab. Sidoarjo",
+    "bidang_pic": "Kalaksa, Sdr. Anang Fauzi, Sdr. Sucahyono dan Sdr. Faex",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261016-0000-4000-8000-000000000001",
+    "judul": "Gerakan Pangan Murah (GPM)/Pasar Tani",
+    "tanggal": "2026-10-16",
+    "waktu": "06:30 - 11:00 WIB",
+    "tempat": "Area Parkir Dinas Pangan Dan Pertanian Kabupaten Sidoarjo Jl. Pahlawan Km 2 Sidoarjo",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261016-0000-4000-8000-000000000002",
+    "judul": "Kerja Bhakti Bersama",
+    "tanggal": "2026-10-16",
+    "waktu": "06:30 WIB - Selesai",
+    "tempat": "lingkungan kantor masing-masing",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261016-0000-4000-8000-000000000003",
+    "judul": "Rapat Evaluasi dan Analisis Media Monitoring Isu Strategis Daerah Mingguan ke-3 Periode Bulan Oktober 2026",
+    "tanggal": "2026-10-16",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring) - Meeting ID: 970 7003 8105 Passcode: pikom https://zoom.us/j/97070038105?pwd=Ftcia7ofHoNtUrn58aDay2TgKPiAHU",
+    "bidang_pic": "Kasubbag. Umpeg dan Sdr. Nirma Rohmani",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261016-0000-4000-8000-000000000004",
+    "judul": "Rekonsiliasi BMD Tribulan III Tahun 2026",
+    "tanggal": "2026-10-16",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Ruang Kerja Bidang Aset Lt. 2 Kantor BPKAD Kab. Sidoarjo",
+    "bidang_pic": "Kasubbag. Umpeg dan staf",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261016-0000-4000-8000-000000000005",
+    "judul": "Rapat kerja membahas Rancangan APBD Tahun Anggaran 2027",
+    "tanggal": "2026-10-16",
+    "waktu": "16:30 WIB - Selesai",
+    "tempat": "Vasa Hotel Surabaya Jl. HR Muhammad No. 31 Surabaya",
+    "bidang_pic": "Kalaksa, Plt. Sekretaris (Kabid PK), Kabid. KLRR, Sdr. Fiqqi, Sdr. Dewi dan Sdr. Rizal",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261015-0000-4000-8000-000000000001",
+    "judul": "Kunjungan Pemadam Kebakaran",
+    "tanggal": "2026-10-15",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Pos Unit Kota",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261015-0000-4000-8000-000000000002",
+    "judul": "Edukasi simulasi bencana",
+    "tanggal": "2026-10-15",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Lingkungan SD AL Muslim",
+    "bidang_pic": "Bid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261015-0000-4000-8000-000000000003",
+    "judul": "Pelatihan Dasar Manajemen Bencana berpola Penerimaan Negara Bukan Pajak (PNBP) Tahun 2026",
+    "tanggal": "2026-10-15",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring)",
+    "bidang_pic": "Sdr. Dyah Purnamasari, Sdr. Sucahyono, Sdr. Nirma Rohmani",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261015-0000-4000-8000-000000000004",
+    "judul": "Apresiasi Kontributor Inovasi Sidoarjo Tahun 2026",
+    "tanggal": "2026-10-15",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Pendopo Delta Wibawa Kabupaten Sidoarjo Bagian BelakangJl. Cokronegoro No. 01 Sidoarjo",
+    "bidang_pic": "Kalaksa dan Sdr. Dhito Tri Wahyudi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261015-0000-4000-8000-000000000005",
+    "judul": "FGD Penyepakatan Delineasi Wilayah Perencanaan dan Penjaringan Isu-Isu Pembangunan Berkelanjutan RDTR di Kabupaten Sidoarjo Provinsi Jawa Timur",
+    "tanggal": "2026-10-15",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Hotel Luminor Sidoarjo",
+    "bidang_pic": "Sdr. Muhammad Ilham Maulana",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261015-0000-4000-8000-000000000006",
+    "judul": "Rapat Koordinasi tentang Rencana Pemberian Bansos Kebakaran Rumah Penduduk di Kelurahan Porong Kec. Porong;Desa Gelam Kec.Candi; dan Desa Sukodono Kec. Sukodono",
+    "tanggal": "2026-10-15",
+    "waktu": "10:00 WIB - Selesai",
+    "tempat": "Ruang Rapat BPBD Kab. Sidoarjo",
+    "bidang_pic": "Kabid. Damkartmat beserta staf dan undangan terlampir",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261014-0000-4000-8000-000000000001",
+    "judul": "Edukasi Mitigasi Bencana",
+    "tanggal": "2026-10-14",
+    "waktu": "07:30 WIB - Selesai",
+    "tempat": "Lapangan belakang sekolah SMP Islam Al-Amin",
+    "bidang_pic": "Sdr. Aries Darmaji dan Sdr. Eko Santoso",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261014-0000-4000-8000-000000000002",
+    "judul": "Pelatihan Dasar Manajemen Bencana berpola Penerimaan Negara Bukan Pajak (PNBP) Tahun 2026",
+    "tanggal": "2026-10-14",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring)",
+    "bidang_pic": "Sdr. Dyah Purnamasari, Sdr. Sucahyono, Sdr. Nirma Rohmani",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261014-0000-4000-8000-000000000003",
+    "judul": "Kunjungan Edukasi Pemadam Kebakaran",
+    "tanggal": "2026-10-14",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "PG-TK The Naff School Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261014-0000-4000-8000-000000000004",
+    "judul": "Edukasi Pemadam Kebakaran TK TPQ TAPAS MIRNA 19",
+    "tanggal": "2026-10-14",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Pos Damkar Sukodono",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261014-0000-4000-8000-000000000005",
+    "judul": "Peringatan Bulan Pengurangan Risiko Bencana Tahun 2026 Bimbingan Teknis Sistem Rambu Bencana",
+    "tanggal": "2026-10-14",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Ruang Paripurna Lantai 3, Bappeda Provinsi Banten",
+    "bidang_pic": "Plt. Sekretaris, Sdr. Agus Sugiharto dan Sdr. Hamdan Maulana Arsyad",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261014-0000-4000-8000-000000000006",
+    "judul": "Pelatihan Mitigasi Bencana",
+    "tanggal": "2026-10-14",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Gedung Balai Desa Tambak Oso JL.Masjid RT.004 RW.001 Desa Tambak Oso–Waru-SDA",
+    "bidang_pic": "Bid. PK dan tim",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261014-0000-4000-8000-000000000007",
+    "judul": "Apel Kesiapsiagaan Bencana Hidrometrologi di Kabupaten Sidoarjo",
+    "tanggal": "2026-10-14",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Pendopo Delta Wibawa Sidoarjo Jl. Cokronegoro, Kec. Sidoarjo, Kabupaten Sidoarjo, Jawa Timur 61234",
+    "bidang_pic": "Kalaksa, TRC 10 orang dan Damkar 30 orang",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261014-0000-4000-8000-000000000008",
+    "judul": "Asistensi Pelaporan SPM Triwulan III Tahun 2026 di Kab.Sidoarjo",
+    "tanggal": "2026-10-14",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Ruang Rapat Delta Praja Sekretariat Daerah Kabupaten Sidoarjo Jl. Gubernur Suryo Nomor 1 Sidoarjo",
+    "bidang_pic": "Staf Operator SPM Bid. PK dan Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261014-0000-4000-8000-000000000009",
+    "judul": "Pengambilan Sumpah Pegawai Negeri Sipil",
+    "tanggal": "2026-10-14",
+    "waktu": "10:00 WIB - Selesai",
+    "tempat": "Ruang Rapat Setda Lantai 1",
+    "bidang_pic": "Sdr. Muhammad Ilham Maulana",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261013-0000-4000-8000-000000000001",
+    "judul": "Pelatihan Dasar Manajemen Bencana berpola Penerimaan Negara Bukan Pajak (PNBP) Tahun 2026",
+    "tanggal": "2026-10-13",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring)",
+    "bidang_pic": "Sdr. Dyah Purnamasari, Sdr. Sucahyono, Sdr. Nirma Rohmani",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261013-0000-4000-8000-000000000002",
+    "judul": "Desk Indikator Kinerja PAPBD Tahun Anggaran 2026",
+    "tanggal": "2026-10-13",
+    "waktu": "08:30 - 16:00 WIB",
+    "tempat": "Ruang Rapat BPKAD Kabupaten Sidoarjo",
+    "bidang_pic": "Sdr. Dini Aprilia P",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261013-0000-4000-8000-000000000003",
+    "judul": "Peringatan Bulan Pengurangan Risiko Bencana Tahun 2026 Bimbingan Teknis Sistem Rambu Bencana",
+    "tanggal": "2026-10-13",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Ruang Paripurna Lantai 3, Bappeda Provinsi Banten",
+    "bidang_pic": "Plt. Sekretaris, Sdr. Agus Sugiharto dan Sdr. Muhammad Ilham Maulana",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261013-0000-4000-8000-000000000004",
+    "judul": "Pembinaan Izin Melakukan Perkawinan",
+    "tanggal": "2026-10-13",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Ruang Kelas Delta Widya Lantai 3 Badan Kepegawaian Daerah Kabupaten Sidoarjo Jalan Mojopahit No. 5 Larangan, Candi – Sidoarjo",
+    "bidang_pic": "Sdr. Eko Agus Prianto dan istri, Sdr. Muhammad Iqbalul Rifky dan istri",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261013-0000-4000-8000-000000000005",
+    "judul": "Penilaian Dokumen Andal dan RKL-RPLKegiatan Penyimpanan dan Pergudangan dengan pemrakarsa PT. Bintang Makmur yang Berlokasi di Jl. Lingkar Timur, KO. Pergudangan Bintang Makmur Kelurahan Gebang Kecamatan Sidoarjo Kabupaten Sidoarjo",
+    "tanggal": "2026-10-13",
+    "waktu": "12:30 WIB - Selesai",
+    "tempat": "Ruang Rapat Dinas Lingkungan Hidup dan Kebersihan Kabupaten Sidoarjo",
+    "bidang_pic": "Bidang PK/Aries Darmaji",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261012-0000-4000-8000-000000000001",
+    "judul": "Upacara Hari Jadi ke-81 Provinsi Jawa Timur",
+    "tanggal": "2026-10-12",
+    "waktu": "07:00 WIB - Selesai",
+    "tempat": "Alun-alun Kabupaten Sidoarjo memakai Pakaian Khas Jawa Timur",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261012-0000-4000-8000-000000000002",
+    "judul": "Pelatihan Dasar Manajemen Bencana berpola Penerimaan Negara Bukan Pajak (PNBP) Tahun 2026",
+    "tanggal": "2026-10-12",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring)",
+    "bidang_pic": "Sdr. Dyah Purnamasari, Sdr. Sucahyono, Sdr. Nirma Rohmani",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261012-0000-4000-8000-000000000003",
+    "judul": "Kunjungan pemadam kebakaran",
+    "tanggal": "2026-10-12",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Pos Pemadam Kebakaran Unit Krian oleh TK ABA Balongbendo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261012-0000-4000-8000-000000000004",
+    "judul": "Rapat Koordinasi terkait kerusakan bangunan Bawaslu Kabupaten Sidoarjo",
+    "tanggal": "2026-10-12",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Ruang Rapat BPBD Kab. Sidoarjo",
+    "bidang_pic": "Kalaksa, Plt. Sekretaris, Kabid KLRR dan undangan terlampir",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261012-0000-4000-8000-000000000005",
+    "judul": "Kegiatan Pelatihan Pemadam Kebakaran",
+    "tanggal": "2026-10-12",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Pendopo Balai Desa Larangan",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261012-0000-4000-8000-000000000006",
+    "judul": "Kunjungan edukasi ke BPBD",
+    "tanggal": "2026-10-12",
+    "waktu": "13:00 WIB - Selesai",
+    "tempat": "Ruang Rapat BPBD Kab. Sidoarjo",
+    "bidang_pic": "Bid. PK dan Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261009-0000-4000-8000-000000000001",
+    "judul": "Senam pagi Bersama ASN",
+    "tanggal": "2026-10-09",
+    "waktu": "06:30 WIB - Selesai",
+    "tempat": "Alun-alun Sidoarjo",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261009-0000-4000-8000-000000000002",
+    "judul": "kegiatan Regular Cleanup dengan melakukan pembersihan aliran sungai dan daratan yang tercemar sanpah (IIIegal Dumping)",
+    "tanggal": "2026-10-09",
+    "waktu": "07:00 - 11:00 WIB",
+    "tempat": "Desa Kepuhkiriman, Kecamatan Waru",
+    "bidang_pic": "TRC",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261009-0000-4000-8000-000000000003",
+    "judul": "Rapat Koordinasi, Monitoring dan Evaluasi Program Jaminan Sosial Ketenagakerjaan DBHCHT Tahun 2026 dan Studi Implementasi Penguatan UCJ",
+    "tanggal": "2026-10-09",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Hotel Patra Semarang & Convention Candi Baru,Jl. Ungaran Raya,Wonotinggal,Candisari, Semarang",
+    "bidang_pic": "Sdr. Eko Fitrianto",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261009-0000-4000-8000-000000000004",
+    "judul": "Kegiatan Penanaman Pohon Integritas Bawaslu",
+    "tanggal": "2026-10-09",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Halamn Kantor Bawaslu Kab. Sidoarjo",
+    "bidang_pic": "Plt. Sekretaris",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261009-0000-4000-8000-000000000005",
+    "judul": "Gladi Bersih",
+    "tanggal": "2026-10-09",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Alun-alun Sidoarjo",
+    "bidang_pic": "Perwakilan 2 orang Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261009-0000-4000-8000-000000000006",
+    "judul": "Praktik Pemadaman Kebakaran Pemukiman",
+    "tanggal": "2026-10-09",
+    "waktu": "16:00 WIB - Selesai",
+    "tempat": "Bumi Perkemahan Tanjek Wagir",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261008-0000-4000-8000-000000000002",
+    "judul": "Webinar ASN Seri 16",
+    "tanggal": "2026-10-08",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Zoom Meeting (Daring) (Live Streaming YouTube BPSDM JATIM TV Link (Pendaftaran, Zoom, Virtual Background) [https://semestabangkom.id])",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261008-0000-4000-8000-000000000003",
+    "judul": "Pelatihan Penanggulangan Kebakaran",
+    "tanggal": "2026-10-08",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "PT. Surya Indo Plastic, Jl. Raya Lebo No. 2 Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261008-0000-4000-8000-000000000004",
+    "judul": "Pelatihan Pemadam Kebakaran",
+    "tanggal": "2026-10-08",
+    "waktu": "11:00 WIB - Selesai",
+    "tempat": "Aula Gardenia lt 2 Puskesmas Sukodono, Jl. Raya Anggaswangi rt. 01 rw. 01 Sukodono – Sidoarjo",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261008-0000-4000-8000-000000000001",
+    "judul": "Rapat Koordinasi, Monitoring dan Evaluasi Program Jaminan Sosial Ketenagakerjaan DBHCHT Tahun 2026 dan Studi Implementasi Penguatan UCJ",
+    "tanggal": "2026-10-08",
+    "waktu": "11:30 WIB - Selesai",
+    "tempat": "Hotel Patra Semarang & Convention Candi Baru,Jl. Ungaran Raya,Wonotinggal,Candisari, Semarang",
+    "bidang_pic": "Sdr. Eko Fitrianto",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261008-0000-4000-8000-000000000005",
+    "judul": "Kegiatan Koordinasi persiapan pembentukan Satuan Pendidikan Aman Bencana (SPAB)",
+    "tanggal": "2026-10-08",
+    "waktu": "12:30 WIB - Selesai",
+    "tempat": "SMAN 1 Krembung secara zoom meeting (Link Zoom Meeting : https://tinyurl.com/bpbdjatim-spab2026 Meeting ID : 862 5836 2132 Passcode : bpbdjatim)",
+    "bidang_pic": "Bid. PK",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261007-0000-4000-8000-000000000001",
+    "judul": "Rapat Pembinaan dan Pengawasan Standar Pelayanan Minimal (SPM) Sub Urusan Bencana di Jawa Timur Tahun 2026",
+    "tanggal": "2026-10-07",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Ruang Rapat Arjuna Kantor Bakorwil III Malang, Jl Simpang Ijen No. 2, Malang",
+    "bidang_pic": "Kabid. PK dan Sdr. Hamdan Maulana A",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261007-0000-4000-8000-000000000002",
+    "judul": "Kegiatan verifikasi penilaian Indeks Ketahanan Daerah(IKD) Tahun 2026",
+    "tanggal": "2026-10-07",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Kantor BPBD Provinsi Jawa Timur, Jl. Letjend S Parman No.55, Krajan Kulon, Kec. Waru, Kabupaten Sidoarjo,Jawa Timur",
+    "bidang_pic": "Sdr. Agus Sugiharto",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261007-0000-4000-8000-000000000003",
+    "judul": "Permohonan Pelatihan Penanggulangan Kebakaran",
+    "tanggal": "2026-10-07",
+    "waktu": "10:00 WIB - Selesai",
+    "tempat": "PT. Surya Indo Plastic",
+    "bidang_pic": "Bid. Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261006-0000-4000-8000-000000000001",
+    "judul": "Kegiatan Airport Rescue & Fire Fighting Challenges Tahun 2026",
+    "tanggal": "2026-10-06",
+    "waktu": "07:30 WIB - Selesai",
+    "tempat": "Gedung Fire Station T1 Bandar Udara Internasional Juanda, Kec.Sedati",
+    "bidang_pic": "Kalaksa beserta Tim Bidang Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261006-0000-4000-8000-000000000002",
+    "judul": "Rapat Dinas dengan Bapak Bupati dan Ibu Wakil Bupati",
+    "tanggal": "2026-10-06",
+    "waktu": "08:00 WIB - Selesai",
+    "tempat": "Ruang Rapat Delta Wicaksana (Ops Room) Lantai II Sekretariat Daerah Kabupaten Sidoarjo",
+    "bidang_pic": "Belum disposisi",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261006-0000-4000-8000-000000000003",
+    "judul": "Rapat Pembinaan dan Pengawasan Standar Pelayanan Minimal (SPM) Sub Urusan Bencana di Jawa Timur Tahun 2026",
+    "tanggal": "2026-10-06",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Ruang Rapat Arjuna Kantor Bakorwil III Malang, Jl Simpang Ijen No. 2, Malang",
+    "bidang_pic": "Kabid. PK dan Sdr. Hamdan Maulana A",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261006-0000-4000-8000-000000000004",
+    "judul": "Diskusi dan koordinasi pendalaman inovasi Tangguh bencana",
+    "tanggal": "2026-10-06",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Ruang Rapat Riset Lantai I, BRIDA Prov. Jatim",
+    "bidang_pic": "Sdr. Dyah dan Sdr. Aries Darmaji",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261005-0000-4000-8000-000000000001",
+    "judul": "Rapat Koordinasi Pengembangan Destinasi Wisata Makam Dewi Ayu Sekardadu",
+    "tanggal": "2026-10-05",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Ruang Rapat Gedung B DISPORAPAR, Jl. Sultan Agung No. 34 Sidoarjo",
+    "bidang_pic": "Kabid KLRR",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261002-0000-4000-8000-000000000001",
+    "judul": "Senam Bersama",
+    "tanggal": "2026-10-02",
+    "waktu": "06:30 WIB - Selesai",
+    "tempat": "Alun-alun Sidoarjo",
+    "bidang_pic": "Seluruh Pegawai",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261002-0000-4000-8000-000000000003",
+    "judul": "Desk Verfikasi Capaian Kinerja dan Anggaran Perangkat Daerah Triwulan III Tahun 2026",
+    "tanggal": "2026-10-02",
+    "waktu": "08:30 - 12:00 WIB",
+    "tempat": "Menunggu konfirmasi",
+    "bidang_pic": "Sdr. Utami dan Sdr. Dini Aprilia P",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261002-0000-4000-8000-000000000002",
+    "judul": "Undangan PWRI",
+    "tanggal": "2026-10-02",
+    "waktu": "08:30 WIB - Selesai",
+    "tempat": "Kantor BPBD Kab. Sidoarjo",
+    "bidang_pic": "Kalaksa beserta undangan terlampir",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261001-0000-4000-8000-000000000001",
+    "judul": "Upacara Peringatan Hari Kesaktian Pancasila Tahun 2026",
+    "tanggal": "2026-10-01",
+    "waktu": "07:30 WIB - Selesai",
+    "tempat": "Alun-alun Kab. Sidoarjo",
+    "bidang_pic": "Kalaksa",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261001-0000-4000-8000-000000000002",
+    "judul": "Rapat koordinasi kepegawaian",
+    "tanggal": "2026-10-01",
+    "waktu": "09:00 WIB - Selesai",
+    "tempat": "Villa Delta Loka Pemda Sidoarjo, Prigen",
+    "bidang_pic": "Kasubbag. Umpeg",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261001-0000-4000-8000-000000000003",
+    "judul": "Rakor Pamwil dalam rangka Kunker RI -4 beserta rombongan ke wilayah Jawa Timur",
+    "tanggal": "2026-10-01",
+    "waktu": "10:00 WIB - Selesai",
+    "tempat": "Ruang Rapat Hayam Wuruk Lantai VIII Pemprov. Jatim Jl. Pahlawan No.110 Alun-alun Contong, Kec. Bubutan,Kota Surabaya Prov. Jatim",
+    "bidang_pic": "Kabid Damkarmat",
+    "status": "Terjadwal"
+  },
+  {
+    "id": "20261001-0000-4000-8000-000000000004",
+    "judul": "Pelatihan Kesiapsiagaan Darurat Bencana untuk seluruh karyawan Puskesmas Kedungsolo",
+    "tanggal": "2026-10-01",
+    "waktu": "12:00 WIB - Selesai",
+    "tempat": "Menunggu konfirmasi",
+    "bidang_pic": "Bid. PK dan Bid. Damkarmat",
+    "status": "Terjadwal"
   }
 ];
+
+export const PRESET_AGENDAS_OKT_2026: PresetAgendaSeedRow[] =
+  PRESET_AGENDAS_NOV2026_JAN2027.filter((item) => item.tanggal.startsWith('2026-10-'));
 
 export const PRESET_AGENDAS_01_DES_2026: PresetAgendaSeedRow[] =
   PRESET_AGENDAS_NOV2026_JAN2027.filter(
@@ -2129,4 +4058,21 @@ export const PRESET_AGENDAS_01_DES_2026: PresetAgendaSeedRow[] =
 export const PRESET_AGENDAS_03_DES_2026: PresetAgendaSeedRow[] =
   PRESET_AGENDAS_NOV2026_JAN2027.filter((item) => item.tanggal === '2026-12-03');
 
+const DES_POSTER_DATES = new Set([
+  '2026-12-04',
+  '2026-12-07',
+  '2026-12-08',
+  '2026-12-09',
+  '2026-12-10',
+  '2026-12-11',
+  '2026-12-14',
+  '2026-12-15',
+  '2026-12-17',
+  '2026-12-18',
+  '2026-12-21',
+  '2026-12-22',
+  '2026-12-23',
+]);
 
+export const PRESET_AGENDAS_DES_POSTER_2026: PresetAgendaSeedRow[] =
+  PRESET_AGENDAS_NOV2026_JAN2027.filter((item) => DES_POSTER_DATES.has(item.tanggal));
